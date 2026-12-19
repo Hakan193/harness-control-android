@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5 look: block "Disconnected" and "Session ended" (drafts getrennt/beendet) -->
+    <string name="link_lost_title">Disconnected</string>
+    <string name="link_lost_sub">%1$s is not answering. Last state %2$s.</string>
+    <string name="link_lost_sub_nolast">%1$s is not answering.</string>
+    <string name="link_retry">Connect again</string>
+    <string name="link_retrying">Connecting …</string>
+    <string name="link_retry_failed">That did not work.</string>
+    <string name="clock_strength_title">Clock behind messages</string>
+    <string name="clock_strength_quiet">Quiet</string>
+    <string name="clock_strength_medium">Medium</string>
+    <string name="clock_strength_strong">Strong</string>
+    <string name="clock_strength_hint">How strongly the clock shows behind the messages. The text stays easy to read in every step.</string>
+</resources>

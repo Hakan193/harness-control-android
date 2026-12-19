@@ -1,0 +1,3 @@
+Add file to the chat? (Y)es/(N)o [Yes]:
+and then more output follows
+and more

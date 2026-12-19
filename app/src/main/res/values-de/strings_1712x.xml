@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- -X -->
+    <string name="lock1712_shut">%1$d Fehlversuche in Folge: Das Öffnen ist für %2$d Minuten gesperrt, auch wenn die App beendet und neu gestartet wird. Danach kannst du es wieder versuchen. Die Bildschirmsperre des Telefons zählt ihre falschen Eingaben getrennt.</string>
+    <string name="bak1712_title">Automatische Sicherung</string>
+    <string name="bak1712_help">Einmal am Tag, beim Öffnen der App, legt sie eine Sicherung (.hcbak, mit deinem Sicherungspasswort verschlüsselt) in einen Ordner deiner Wahl. Die sieben neuesten Dateien dieser Art bleiben, ältere werden entfernt; andere Dateien im Ordner fasst die App nie an.\n\nEnthalten sind Server, vertraute Server-Fingerabdrücke, Chat-Verlauf, Schaltflächen und Startauswahl. Importierte Schlüsseldateien sind nicht dabei: sie zu lesen braucht deinen Fingerabdruck, den im Hintergrund niemand geben kann. Die manuelle Sicherung oben nimmt sie mit.\n\nDas Passwort liegt auf diesem Telefon, vom Android-Keystore versiegelt, nie als Klartext. Schreib es auf: ohne es kann niemand die Dateien öffnen. Die Funktion ist aus, bis du sie einschaltest; beim Ausschalten werden Passwort und Ordner vergessen.</string>
+    <string name="bak1712_pick">Ordner wählen und einschalten</string>
+    <string name="bak1712_off">Ausschalten</string>
+    <string name="bak1712_folder">Ordner: %1$s</string>
+    <string name="bak1712_never">Noch keine Sicherung gemacht. Die erste entsteht jetzt.</string>
+    <string name="bak1712_last">Letzte Sicherung: %1$s</string>
+    <string name="bak1712_failed">Der letzte Versuch ist fehlgeschlagen (Ordner weg, keine Berechtigung oder kein Platz). Beim nächsten Öffnen der App wird es nach spätestens einer Stunde erneut versucht.</string>
+</resources>

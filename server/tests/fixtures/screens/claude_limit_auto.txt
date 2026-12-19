@@ -1,0 +1,8 @@
+  You've hit your limit · resets 3pm (Europe/Berlin)
+
+  What do you want to do?
+
+  ❯ 1. Wait and continue automatically when the limit resets
+    2. Stop
+
+  Enter to confirm · Esc to cancel

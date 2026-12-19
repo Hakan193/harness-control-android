@@ -1,0 +1,13 @@
+ ☐ Plan
+
+ Which library should we use?
+
+ ❯ 1. Requests
+      Simple and popular
+   2. httpx
+      Async support
+      ❯ 1. Stop and wait for limit to reset
+        2. Add funds to continue with extra usage
+        3. Upgrade your plan
+
+ Enter to select · ↑/↓ to navigate · Esc to cancel

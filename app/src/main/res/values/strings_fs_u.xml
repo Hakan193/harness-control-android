@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_u_menu">Subagents</string>
+    <string name="fs_u_menu_n">Subagents (%1$d)</string>
+    <string name="fs_u_title">Subagents</string>
+    <string name="fs_u_hint">Read only. Updates every few seconds while this is open; nothing is stored on the phone.</string>
+    <string name="fs_u_loading">Loading…</string>
+    <string name="fs_u_none">No subagents in this session yet.</string>
+    <string name="fs_u_nodata">No data: this session does not tell where its transcript lies. It needs the status line hc-statusline.</string>
+    <string name="fs_u_unreadable">The server could not be read just now. Trying again.</string>
+    <string name="fs_u_running">running</string>
+    <string name="fs_u_done">done</string>
+    <string name="fs_u_aborted">aborted</string>
+    <string name="fs_u_started">Started %1$s</string>
+    <string name="fs_u_duration">Duration %1$s</string>
+    <string name="fs_u_model">Model: %1$s</string>
+    <string name="fs_u_steps">Latest steps (newest first)</string>
+    <string name="fs_u_no_steps">No steps seen yet.</string>
+    <string name="fs_u_report">Final report</string>
+    <string name="fs_u_no_report">No final report found in the last part of the transcript.</string>
+    <string name="fs_u_masked">Secrets that were found are shown as ***.</string>
+</resources>

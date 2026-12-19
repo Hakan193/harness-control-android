@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paket A: Start-Dialog, Chat-Knopf der Sitzungsliste, Übernehmen, Limits -->
+    <string name="sd_title">Sitzung starten</string>
+    <string name="sd_title_restart">Neu mit Chat starten</string>
+    <string name="sd_agent">Agent</string>
+    <string name="sd_agent_generic">Anderer Agent</string>
+    <string name="sd_command">Befehl des Agenten</string>
+    <string name="sd_command_hint">Das Programm und seine Parameter, z. B. opencode --model x. Leerzeichen trennen, Anführungszeichen halten Wörter zusammen. Nichts davon läuft als Shell-Befehl.</string>
+    <string name="sd_name">Name der Sitzung</string>
+    <string name="sd_bypass">Bypass-Modus</string>
+    <string name="sd_bypass_hint">Der Agent fragt nicht, bevor er Befehle ausführt oder Dateien ändert. Beim Besitzer vorausgewählt; wird je Server und Agent gemerkt.</string>
+    <string name="sd_code_mode">Code Mode (nur Claude)</string>
+    <string name="sd_code_mode_hint">Setzt beim Start CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1. Wirkt nur in neuen Sitzungen: Eine Sitzung, die ohne Code Mode begonnen wurde, bleibt ohne, auch mit Fortsetzen. Die einmalige Frage „Code Mode einschalten?“ beantwortet die App mit Ja.</string>
+    <string name="sd_code_mode_continue">Fortsetzen und Code Mode zusammen: Eine alte Sitzung, die ohne Code Mode begann, behält die normalen Werkzeuge.</string>
+    <string name="sd_continue">Fortsetzen (--continue)</string>
+    <string name="sd_continue_hint">Setzt das letzte Gespräch des Ordners fort, statt neu zu beginnen.</string>
+    <string name="sd_model">Modell</string>
+    <string name="sd_effort">Denk-Stärke</string>
+    <string name="sd_extras">Zusatzfelder</string>
+    <string name="sd_extras_hint">Jedes Feld wird in Parameter zerlegt (Leerzeichen, Anführungszeichen) und Wort für Wort gesichert. Text läuft nie als zweiter Befehl; ein Wort, das nur ; &amp;&amp; | &gt; oder &lt; ist, wird abgelehnt.</string>
+    <string name="sd_extra_field">Parameter</string>
+    <string name="sd_add">+ Feld hinzufügen</string>
+    <string name="sd_up">Nach oben</string>
+    <string name="sd_down">Nach unten</string>
+    <string name="sd_delete">Feld löschen</string>
+    <string name="sd_pre">Vorab-Befehl (Shell)</string>
+    <string name="sd_pre_hint">Läuft als SHELL-TEXT auf dem Server vor dem Agenten, z. B. source ~/.env. Das ist das einzige Feld ohne Absicherung. Schlägt er fehl, startet der Agent nicht.</string>
+    <string name="sd_start">Starten</string>
+    <string name="sd_restart">Neu starten</string>
+    <string name="sd_starting">Startet…</string>
+    <string name="sessions_chat_open">Chat</string>
+    <string name="sessions_terminal">Terminal</string>
+    <string name="sessions_no_channel">Diese Sitzung hat keinen Chat-Kanal. Der Chat öffnet nur bei einer Sitzung, die die App gestartet hat.</string>
+    <string name="sessions_restart_chat">Neu mit Chat starten</string>
+    <string name="sessions_restart_title">Mit Chat starten?</string>
+    <string name="sessions_restart_text">Die Sitzung wird beendet und im selben Ordner neu gestartet, jetzt mit Chat und --continue. Was eingetippt und nicht gesendet war, geht verloren.</string>
+    <string name="sessions_taken_over">Neu mit Chat gestartet.</string>
+    <string name="sessions_err_not_tmux">Sie läuft nicht in tmux, die App kann sie nicht beenden. Beende sie selbst und starte danach eine neue Sitzung mit Chat.</string>
+    <string name="usage_five_hour">5 h: %1$d %% verbraucht</string>
+    <string name="usage_week">Woche: %1$d %% verbraucht</string>
+    <string name="usage_estimated">geschätzt</string>
+    <string name="usage_none">Limit: noch keine Daten</string>
+    <string name="usage_unknown">Limit: keine Angabe</string>
+</resources>

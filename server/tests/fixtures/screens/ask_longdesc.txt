@@ -1,0 +1,15 @@
+ ☐ Library
+
+ Which library should we use?
+
+ ❯ 1. Requests
+      Simple and popular, synchronous, huge ecosystem of adapters and
+      plugins, well documented, but blocking I/O only so every call
+      waits for the network and cannot be combined with asyncio
+   2. httpx
+      Async support
+   3. Type something.
+ ────────────────────────────
+   4. Chat about this
+
+ Enter to select · ↑/↓ to navigate · Esc to cancel

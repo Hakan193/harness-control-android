@@ -1,0 +1,46 @@
+[Unit]
+Description=Harness Control channel service (loopback only)
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/hc-channeld run
+Restart=on-failure
+RestartSec=3
+# files the service creates (token, socket) are private
+UMask=0077
+# hardening that does not get in the way of tmux and the Unix socket
+# (PrivateTmp stays off: the own tmux server's socket lives in /tmp/tmux-<uid>)
+NoNewPrivileges=true
+PrivateTmp=false
+ProtectSystem=strict
+ProtectHome=read-only
+RuntimeDirectory=harness-control
+RuntimeDirectoryMode=0700
+ReadWritePaths=-%h/.config/harness-control -%h/.local/share/harness-control/inbox -%h/.local/share/harness-control/outbox
+# Write access to the working folders (turn diff / undo) comes from the drop-in hc-channeld.service.d/workdirs.conf that install.sh writes
+# from ~/.config/harness-control/workdirs (default $HOME). Where that is wide, secrets and start-up places stay out of reach:
+InaccessiblePaths=-%h/.ssh -%h/.gnupg -%h/.aws
+ReadOnlyPaths=-%h/.config/systemd -%h/.local/bin -%h/.local/share/harness-control/lib -%h/.bashrc -%h/.profile -%h/.bash_profile
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+ProcSubset=pid
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=default.target

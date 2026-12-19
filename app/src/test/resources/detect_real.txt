@@ -1,0 +1,26 @@
+Sdefault
+P@@HC@@default@@HC@@tunnel-a@@HC@@1796050321@@HC@@0@@HC@@3939755@@HC@@/home/dev/projects/assistant@@HC@@bash
+P@@HC@@default@@HC@@tunnel-b@@HC@@1796162969@@HC@@0@@HC@@1609295@@HC@@/home/dev@@HC@@bash
+P@@HC@@default@@HC@@web-b@@HC@@1796162968@@HC@@0@@HC@@1609282@@HC@@/tmp/work/web-b@@HC@@python3
+P@@HC@@default@@HC@@web-a@@HC@@1795172247@@HC@@0@@HC@@1199393@@HC@@/home/dev/projects/assistant/frontend@@HC@@bash
+P@@HC@@default@@HC@@harness@@HC@@1797191214@@HC@@0@@HC@@1530478@@HC@@/home/dev@@HC@@bash
+P@@HC@@default@@HC@@assistant@@HC@@1789111648@@HC@@0@@HC@@651128@@HC@@/home/dev@@HC@@bash
+P@@HC@@default@@HC@@worker@@HC@@1783099610@@HC@@0@@HC@@2490581@@HC@@/home/dev/projects/worker@@HC@@bash
+P@@HC@@default@@HC@@app-one@@HC@@1785702800@@HC@@0@@HC@@710807@@HC@@/home/dev/projects/app-one @@HC@@claude
+X651128 19798 1844201 bash -c cd /home/dev && bash /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-skip-permissions PROMPT
+X19798 1 14718758 
+X651129 651128 1844201 bash /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-skip-permissions PROMPT
+X651143 651129 1844201 bash /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-skip-permissions PROMPT
+X651144 651129 1844201 /usr/bin/claude --channels plugin:telegram@claude-plugins-official --dangerously-skip-permissions PROMPT
+X660052 651144 1843184 bun run --cwd /home/dev/.claude/plugins/cache/claude-plugins-official/telegram/0.0.7 --shell=bun --silent start
+X1456019 651144 531909 /bin/bash -c source /home/dev/.claude/shell-snapshots/snapshot-bash-1795679547340-16a02z.sh 2>/dev/null || true && \builtin shopt -u extglob 2>/dev/null || true && { \builtin unalias -- 'which'; \builtin unset -f -- 'which'; } >/dev/null 2>&1 || true && { \builtin unalias -- 'unsetenv'; \builtin unset -f -- 'unsetenv'; } >/dev/null 2>&1 || true && eval 'cd /tmp/work/wt/fronte
+X2310294 1 366 /home/dev/.local/bin/claude daemon run --json-path /home/dev/.claude/daemon.json --log-file /home/dev/.claude/daemon.log --origin transient --spawned-by {"label":"claude","cwd":"/home/dev/projects/assistant","pid":1198170}
+X2310308 2310294 366 claude bg-pty-host --bg-pty-host /tmp/cc-daemon-1000/0a1b2c3d/spare/4e5f6a7b.pty.sock 200 50 -- /home/dev/.local/share/claude/versions/2.1.351 --bg-spare /tmp/cc-daemon-1000/0a1b2c3d/spare/4e5f6a7b.claim.sock
+X2310314 2310308 366 claude bg-spare --bg-spare /tmp/cc-daemon-1000/0a1b2c3d/spare/4e5f6a7b.claim.sock
+X2464938 1 1937605 claude bg-pty-host --bg-pty-host /tmp/cc-daemon-1000/0a1b2c3d/pty/11111111.sock 54 24 -- /home/dev/.local/share/claude/versions/2.1.323 --session-id 11111111-2222-4333-8444-555555555555 --fork-session --resume /home/dev/.claude/projects/-home-dev-projects-assistant/66666666-7777-4888-9999-aaaaaaaaaaaa.jsonl --channels plugin:telegram@claude-plugins-official --model opus --permission-mode bypassP
+X2465176 2464938 1937604 /home/dev/.local/share/claude/versions/2.1.323 --session-id 11111111-2222-4333-8444-555555555555 --fork-session --resume /home/dev/.claude/projects/-home-dev-projects-assistant/66666666-7777-4888-9999-aaaaaaaaaaaa.jsonl --channels plugin:telegram@claude-plugins-official --model opus --permission-mode bypassPermissions
+X4190849 710807 5632868 /usr/bin/claude --channels plugin:telegram@claude-plugins-official
+X710807 19798 11819928 
+X4191086 4190849 5632866 bun run --cwd /home/dev/.claude/plugins/cache/claude-plugins-official/telegram/0.0.7 --shell=bun --silent start
+X4191088 4190849 5632866 
+E

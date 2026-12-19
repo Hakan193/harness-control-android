@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Labels of the switches on the page "Functions" (res name fn_<key>); the key list is core/Funktion*.kt, FsStringsTest keeps both in step -->
+    <string name="fn_a_f5_animationen">Fade-in animations in the chat</string>
+    <string name="fn_a_w10_diff_zitat">Changes: tapping a code line quotes it</string>
+    <string name="fn_a_w5_nachrichten">Messages: quote jumps to the original, pin, floating date bar</string>
+    <string name="fn_a_w6_sprachnachricht">Voice message: hold, lock upwards, cancel to the left</string>
+    <string name="fn_b_haptik">Haptic feedback for back swipe, closing a picture and ticking a box</string>
+    <string name="fn_b_uebergaenge">Transitions between pages (sliding, back preview)</string>
+    <string name="fn_b_uhrwerk">Animate the clockwork in the chat background</string>
+    <string name="fn_c_w1_taetigkeit">What the agent is doing right now (tool line in the chat and in the list)</string>
+    <string name="fn_c_w2_statusleiste">Live display in the status bar with a stop button</string>
+    <string name="fn_c_w3_liste">Chat list: waiting for you, filters, archive, unread, search in all chats</string>
+    <string name="fn_c_w4_android">Android integration: conversations, share target, widget, bubbles</string>
+    <string name="fn_c_w8_kosten">Cost and duration per session</string>
+    <string name="fn_c_w9_planen">Schedule messages (send later)</string>
+</resources>

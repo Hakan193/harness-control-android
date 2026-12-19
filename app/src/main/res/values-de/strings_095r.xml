@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5 Aussehen "Ruhe" -->
+    <string name="card_kicker_question">Frage</string>
+    <string name="card_kicker_multi">Frage \u00b7 Mehrfachauswahl</string>
+    <string name="card_kicker_permission">Freigabe nötig</string>
+    <string name="chats_search_hint">Chats durchsuchen</string>
+    <plurals name="chats_summary_wait">
+        <item quantity="one">%d wartet auf dich</item>
+        <item quantity="other">%d warten auf dich</item>
+    </plurals>
+    <plurals name="chats_summary_work">
+        <item quantity="one">%d arbeitet</item>
+        <item quantity="other">%d arbeiten</item>
+    </plurals>
+    <string name="chat_empty_title">Noch nichts gesagt</string>
+    <string name="chat_empty_hint">Schreib %1$s, was zu tun ist.</string>
+    <string name="pp_caption_kicker">Text zu Bild %1$d</string>
+    <string name="pp_goes_to">Geht an %1$s</string>
+    <string name="pp_sub">Bild %1$d von %2$d</string>
+    <plurals name="pp_title_n">
+        <item quantity="one">%d Bild</item>
+        <item quantity="other">%d Bilder</item>
+    </plurals>
+    <string name="chat_ended_sub">Die Sitzung läuft nicht mehr. Neu starten startet sie im selben Ordner neu und nimmt, wenn das Werkzeug es kann, die letzte Unterhaltung wieder auf. Der Verlauf hier bleibt.</string>
+</resources>

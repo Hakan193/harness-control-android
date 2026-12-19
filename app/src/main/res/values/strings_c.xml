@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="c_err_key_rejected">The provider did not accept the key. Check the key and the web address in \"Language and voice\".</string>
+    <string name="c_err_service">The provider answered with an error. Check the model, the voice and the web address in \"Language and voice\".</string>
+    <string name="c_err_too_long">The recording is too long for the provider.</string>
+
+    <string name="c_dict_provider">Dictation provider</string>
+    <string name="c_speech_provider">Voice for reading aloud</string>
+    <string name="c_dict_phone">Recognizer of the phone (no key)</string>
+    <string name="c_speech_phone">Speech output of the phone (no key)</string>
+    <string name="c_provider_add">Add a provider</string>
+    <string name="c_provider_edit">Edit provider</string>
+    <string name="c_provider_delete">Delete this provider and its key</string>
+    <string name="c_key_saved">key saved</string>
+    <string name="c_no_key">no key yet</string>
+    <string name="c_dict_fallback">This provider cannot be used yet (key, address or model missing). Until then the recognizer of the phone is used.</string>
+    <string name="c_speech_fallback">This provider cannot be used yet (key, address or model missing). Until then the speech output of the phone is used.</string>
+    <string name="c_dict_cloud_note">With a provider, the sound of what you dictate goes to that provider\'s server, with your own key. This app keeps no recording. The wish for the recognizer without internet above has priority: then the phone listens.</string>
+    <string name="c_speech_cloud_note">With a provider, the text that is read aloud goes to that provider\'s server, with your own key. Without a key the speech output of the phone reads.</string>
+    <string name="c_more_voices">More voices: choose the speech output of the phone</string>
+    <string name="c_more_voices_note">Piper voices: install a speech engine that offers them (for example SherpaTTS, from F-Droid) and choose it as the speech output of the phone. This app then reads with it. Piper is not part of this app.</string>
+
+    <string name="c_field_name">Name</string>
+    <string name="c_field_preset">Web address</string>
+    <string name="c_preset_own">Own address</string>
+    <string name="c_type_openai">OpenAI-compatible</string>
+    <string name="c_type_eleven">ElevenLabs</string>
+    <string name="c_field_url">Base address (https)</string>
+    <string name="c_url_https">Only https is allowed (plain http only for localhost).</string>
+    <string name="c_url_invalid">This is not a web address.</string>
+    <string name="c_field_key">API key</string>
+    <string name="c_field_key_saved">API key (saved; type to replace)</string>
+    <string name="c_key_needed">Kept sealed in the Android Keystore of this phone, never in a backup. Needed for this provider.</string>
+    <string name="c_key_optional">Kept sealed in the Android Keystore of this phone, never in a backup. Leave empty for a server that needs none.</string>
+    <string name="c_key_delete">Delete the saved key</string>
+    <string name="c_field_model">Model</string>
+    <string name="c_load_models">Load the list of models</string>
+    <string name="c_field_voice">Voice (for example alloy)</string>
+    <string name="c_field_voice_id">Voice (ID)</string>
+    <string name="c_load_voices">Load the list of voices</string>
+    <string name="c_loading">Loading…</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="y_swipe_dangerous">This question could delete or change something. It cannot be allowed by swiping: tap Allow, or swipe left to deny.</string>
+    <string name="y_swipe_help">Swiping right never allows a question that could delete, overwrite or publish something; swipe left (deny) always works, and tapping Allow still does.</string>
+    <string name="y_apk_title">Install app</string>
+    <string name="y_apk_warn">Only install this if you expected it and trust the sender. Nothing is installed until you tap the button; the system then asks once more.</string>
+    <string name="y_apk_sum">SHA-256 of this file (compare it with what the sender gave you):</string>
+    <string name="y_apk_source">This app is not yet allowed to install apps. The button opens the system page where you can allow it; come back and tap Install again.</string>
+    <string name="y_apk_install">Install</string>
+    <string name="y_apk_settings">Open settings</string>
+    <string name="y_apk_help">Files that are apps (.apk): the file card offers Install instead of Open. You see the SHA-256 of the file first; nothing is installed without your tap.</string>
+    <string name="y_attach_video">Record video</string>
+    <string name="y_video_help">Paper clip, Record video: the camera app of your phone records a short, small clip (low quality, at most 60 seconds) and it is sent like any file. Recording the screen is not built yet.</string>
+    <string name="y_health_service">Service hc-channeld: %1$s</string>
+    <string name="y_health_docker_ok">Docker: no container restarting or failed</string>
+    <string name="y_health_docker_bad">Docker: %1$d restarting, %2$d ended with an error</string>
+    <string name="y_help_sessions">Here you see the assistants that run on this server: which one, in which folder, how long, and whether the chat is connected. They are found by looking at tmux and at the programs of your user.\n\n\"Open\" shows the screen of a session. \"Attach to chat\" will make it appear in the chat; that part comes with the server update.\n\n\"+ New session\" starts an assistant in a folder of your choice.\n\nServer card: besides disk, memory and load it shows whether the chat service (hc-channeld) runs and, if docker is installed, how many containers restart in a loop or ended with an error (finished jobs with code 0 are not counted). Lines are left out when the server has no such service or docker.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5: picture preview before sending, one caption per picture, viewer with caption, bubble -->
+    <string name="pp_caption_hint">Add a caption…</string>
+    <string name="pp_caption_count">%1$d / %2$d</string>
+    <string name="pp_edit">Edit</string>
+    <string name="pp_remove">Remove this picture</string>
+    <string name="pp_add">Add picture</string>
+    <string name="pp_discard">Discard pictures</string>
+    <string name="pp_send">Send</string>
+    <string name="pp_send_n">Send %1$d pictures</string>
+    <string name="pp_thumb">Picture %1$d of %2$d, show</string>
+    <string name="pp_back_unsent">Not all pictures went out. They are back in the preview.</string>
+    <string name="pp_tool_group">Tools</string>
+    <string name="pp_caption_more">Show more</string>
+    <string name="pp_caption_less">Show less</string>
+    <string name="pp_color_red">Red</string>
+    <string name="pp_color_yellow">Yellow</string>
+    <string name="pp_color_blue">Blue</string>
+    <string name="pp_color_white">White</string>
+    <string name="pp_next_picture">Next picture</string>
+    <string name="pp_previous_picture">Previous picture</string>
+</resources>

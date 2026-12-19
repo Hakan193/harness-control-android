@@ -1,0 +1,21 @@
+{
+  "cards": false,
+  "_cards_comment": "No cards until real recorded screens exist for this tool: tests/fixtures, then set cards to true in ~/.config/harness-control/profiles/codex.json",
+  "name": "codex",
+  "submit_delay": 0.5,
+  "screen_lock": "no_dialog",
+  "hook_ready": true,
+  "first_start": ["(?i)do you trust the (files|contents)"],
+  "_comment": "Codex CLI. Fixture is a synthetic re-creation, unverified against a real run.",
+  "pointer": "›❯>",
+  "abort_keys": ["Escape"],
+  "submit_key": "Enter",
+  "max_trailing_lines": 6,
+  "max_gap": 2,
+  "kinds": [
+    {"kind": "permission", "match": ["(?i)would you like to", "(?i)allow codex", "(?i)approve"]}
+  ],
+  "roles": {"allow": "^(Yes|Ja)\\b", "deny": "^(No|Nein)\\b"},
+  "custom_option": "(?i)tell codex what to do differently",
+  "yesno": null
+}

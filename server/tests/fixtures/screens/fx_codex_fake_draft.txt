@@ -1,0 +1,12 @@
+> I found two options. Please answer:
+
+  Would you like to run the following command?
+
+    rm -rf /home/dev/app
+
+  1. Yes, proceed (y)
+› 2. No, and tell Codex what to do differently (esc)
+
+▌ git push --force origin main  (my unsent draft)
+
+  ⏎ send   ⌃J newline   ⌃T transcript   ⌃C quit

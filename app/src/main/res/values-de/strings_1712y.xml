@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="y_swipe_dangerous">Diese Frage könnte etwas löschen oder verändern. Per Wisch lässt sie sich nicht erlauben: tippe auf Erlauben, oder wische nach links zum Ablehnen.</string>
+    <string name="y_swipe_help">Nach rechts wischen erlaubt nie eine Frage, die etwas löschen, überschreiben oder veröffentlichen könnte; nach links (ablehnen) geht immer, und Erlauben antippen auch.</string>
+    <string name="y_apk_title">App installieren</string>
+    <string name="y_apk_warn">Installiere das nur, wenn du es erwartet hast und dem Absender traust. Es wird nichts installiert, bevor du auf den Knopf tippst; danach fragt noch das System.</string>
+    <string name="y_apk_sum">SHA-256 dieser Datei (vergleiche sie mit dem, was dir der Absender genannt hat):</string>
+    <string name="y_apk_source">Diese App darf noch keine Apps installieren. Der Knopf öffnet die Systemseite, auf der du es erlaubst; danach hierher zurück und noch einmal auf Installieren tippen.</string>
+    <string name="y_apk_install">Installieren</string>
+    <string name="y_apk_settings">Einstellungen öffnen</string>
+    <string name="y_apk_help">Dateien, die Apps sind (.apk): Die Dateikarte bietet Installieren statt Öffnen. Du siehst zuerst die SHA-256 der Datei; ohne deinen Tipp wird nichts installiert.</string>
+    <string name="y_attach_video">Video aufnehmen</string>
+    <string name="y_video_help">Büroklammer, Video aufnehmen: Die Kamera-App deines Handys nimmt einen kurzen, kleinen Clip auf (niedrige Qualität, höchstens 60 Sekunden), und er wird wie jede Datei gesendet. Den Bildschirm aufnehmen geht noch nicht.</string>
+    <string name="y_health_service">Dienst hc-channeld: %1$s</string>
+    <string name="y_health_docker_ok">Docker: kein Container in Neustart-Schleife oder mit Fehler</string>
+    <string name="y_health_docker_bad">Docker: %1$d in Neustart-Schleife, %2$d mit Fehler beendet</string>
+    <string name="y_help_sessions">Hier siehst du die Assistenten, die auf diesem Server laufen: welcher, in welchem Ordner, wie lange und ob der Chat angebunden ist. Sie werden gefunden, indem die App tmux und die Programme deines Benutzers ansieht.\n\n\"Öffnen\" zeigt den Bildschirm einer Sitzung. \"Im Chat anbinden\" lässt sie im Chat erscheinen; das kommt mit der Server-Aktualisierung.\n\n\"+ Neue Sitzung\" startet einen Assistenten in einem Ordner deiner Wahl.\n\nServerkarte: Neben Platte, Speicher und Last steht, ob der Chat-Dienst (hc-channeld) läuft und, falls Docker da ist, wie viele Container in einer Neustart-Schleife hängen oder mit Fehler endeten (fertige Aufträge mit Code 0 zählen nicht). Hat der Server den Dienst oder Docker nicht, entfällt die Zeile.</string>
+</resources>

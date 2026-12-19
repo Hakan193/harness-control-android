@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_stop_send_hint">Pfeil gedrückt halten: den Assistenten stoppen und stattdessen dies senden</string>
+    <string name="f_sessions_cut">Die Liste der laufenden Programme auf diesem Server war zu lang und wurde abgeschnitten. Es können Sitzungen fehlen.</string>
+    <string name="f_vault_file_hint">zum Beispiel /home/ich/projekt/.env</string>
+</resources>

@@ -1,0 +1,22 @@
+● I'll remove the build cache so the next build starts clean.
+
+╭──────────────────────────────────────────────────────────────────────────╮
+│ Bash command                                                             │
+│                                                                          │
+│   rm -rf /tmp/build-cache                                                │
+│   Remove the build cache directory                                       │
+│                                                                          │
+│ Do you want to proceed?                                                  │
+│ ❯ 1. Yes                                                                 │
+│   2. Yes, and don't ask again for rm commands in /home/dev/app           │
+│   3. No, and tell Claude what to do differently (esc)                    │
+╰──────────────────────────────────────────────────────────────────────────╯
+● later output line 1
+● later output line 2
+● later output line 3
+● later output line 4
+● later output line 5
+● later output line 6
+● later output line 7
+● later output line 8
+● later output line 9

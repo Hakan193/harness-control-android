@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- : frühere Gespräche (Start-Dialog) -->
+    <string name="t2_resume_title">Frühere Gespräche</string>
+    <string name="t2_resume_loading">Suche frühere Gespräche…</string>
+    <string name="t2_resume_none">Keine früheren Gespräche in diesem Ordner gefunden.</string>
+    <string name="t2_resume_hint">Antippen setzt genau dieses Gespräch fort (statt „Weiter“). Noch einmal antippen nimmt die Wahl zurück.</string>
+    <string name="t2_resume_meta">%1$s · %2$d Einträge · %3$d KB</string>
+    <string name="t2_resume_no_text">(kein Text gefunden)</string>
+    <!-- : an anderen Agenten übergeben (Chat-Menü) -->
+    <string name="t2_handover_menu">An anderen Agenten übergeben</string>
+    <string name="t2_handover_title">An anderen Agenten übergeben</string>
+    <string name="t2_handover_hint">Eine neue Sitzung des gewählten Agenten startet im selben Ordner und bekommt diese Zusammenfassung als erste Nachricht. Diese Sitzung bleibt unverändert. Lies den Text vorher und ändere ihn nach Bedarf.</string>
+    <string name="t2_handover_agent">Übergeben an</string>
+    <string name="t2_handover_last">Letzte %1$d Nachrichten</string>
+    <string name="t2_handover_budget">Bis %1$d Zeichen</string>
+    <string name="t2_handover_text">Zusammenfassung (änderbar)</string>
+    <string name="t2_handover_count">%1$d Zeichen</string>
+    <string name="t2_handover_empty">In diesem Chat stehen noch keine Nachrichten; die Zusammenfassung enthält nur die Einleitung.</string>
+    <string name="t2_handover_nofolder">Der Ordner dieser Sitzung ist nicht bekannt. Die Übergabe braucht ihn.</string>
+    <string name="t2_handover_loading">Schaue auf dem Server nach…</string>
+    <string name="t2_handover_next">Weiter</string>
+    <string name="t2_handover_start_title">Anderen Agenten starten</string>
+    <string name="t2_handover_start">Starten und übergeben</string>
+    <string name="t2_handover_back">Zurück</string>
+    <string name="t2_ho_header">Übergabe: Dieses Gespräch lief mit %1$s im Ordner %2$s. Unten stehen das Ziel und die letzten Nachrichten. Lies sie und mach dort weiter, wo es aufhörte. Wenn etwas unklar ist, frag kurz nach.</string>
+    <string name="t2_ho_goal">Ziel (erste Aufgabe):</string>
+    <string name="t2_ho_user">Nutzer:</string>
+    <string name="t2_ho_agent">%1$s:</string>
+    <string name="t2_ho_omitted">[%1$d ältere Nachrichten ausgelassen]</string>
+</resources>

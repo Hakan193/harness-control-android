@@ -1,0 +1,8 @@
+Choose an action:
+  1. Allow once
+  2. Always allow
+  3. Deny
+╭────────────────────╮
+│ >                  │
+╰────────────────────╯
+  ? for shortcuts

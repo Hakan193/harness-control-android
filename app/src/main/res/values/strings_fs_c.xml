@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feinschliff block C: chat screen -->
+    <string name="fs_c_to_bottom">Scroll to the latest message</string>
+    <string name="fs_c_new_below">%1$d new</string>
+    <string name="fs_c_draft">Draft: %1$s</string>
+    <string name="fs_c_waiting">Waiting for you: %1$s</string>
+    <string name="fs_c_search_menu">Search in chat</string>
+    <string name="fs_c_search_hint">Search in this chat</string>
+    <string name="fs_c_search_count">%1$d of %2$d</string>
+    <string name="fs_c_search_none">No match</string>
+    <string name="fs_c_search_older">Previous match (older)</string>
+    <string name="fs_c_search_newer">Next match (newer)</string>
+    <string name="fs_c_search_close">Close search</string>
+    <string name="fs_c_msg_menu">Message menu</string>
+    <string name="fs_c_msg_copy">Copy</string>
+    <string name="fs_c_msg_reply">Reply</string>
+    <string name="fs_c_msg_forward">Forward</string>
+    <string name="fs_c_msg_read_from">Read aloud from here</string>
+    <string name="fs_c_msg_mark">Mark text</string>
+    <string name="fs_c_msg_mark_done">Done marking</string>
+    <string name="fs_c_swipe_reply">Reply</string>
+    <string name="fs_c_viewer_close">Close picture</string>
+    <string name="fs_c_viewer_share">Share</string>
+    <string name="fs_c_viewer_save">Save</string>
+    <string name="fs_c_viewer_open">Open with</string>
+    <string name="fs_c_viewer_page">Picture %1$d of %2$d</string>
+    <string name="fs_c_viewer_loading">Loading picture</string>
+    <string name="fs_c_viewer_failed">The picture could not be loaded</string>
+    <string name="fs_c_loading">Loading messages</string>
+    <string name="fs_c_answer">Answer</string>
+    <string name="fs_c_me">You</string>
+    <string name="fs_c_help">Press a message for a while: copy, reply, forward, read aloud or mark text. A tap on a picture shows it large: zoom with two fingers or a double tap, swipe for the next picture. On a keyboard with keys, Enter sends and Shift+Enter starts a new line. What you have typed stays in the field when you leave the chat; the chat list shows it as \"Draft\".</string>
+</resources>

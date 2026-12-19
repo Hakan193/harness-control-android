@@ -1,0 +1,17 @@
+{
+  "cards": false,
+  "_cards_comment": "No cards until real recorded screens exist for this tool: tests/fixtures, then set cards to true in ~/.config/harness-control/profiles/aider.json",
+  "name": "aider",
+  "_comment": "aider asks (Y)es/(N)o questions on the last line; no numbered menu. Fixture is synthetic.",
+  "pointer": "❯>",
+  "abort_keys": ["C-c"],
+  "submit_key": "Enter",
+  "max_trailing_lines": 6,
+  "kinds": [
+    {"kind": "permission", "match": ["(?i)add .* to the chat", "(?i)run shell command", "(?i)create new file", "(?i)allow edits"]}
+  ],
+  "roles": {},
+  "idle": "^(aider)?>\\s*$",
+  "yesno_keys": "ynasdq",
+  "yesno": "\\(Y\\)es/\\(N\\)o"
+}

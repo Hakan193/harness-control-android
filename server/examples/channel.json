@@ -1,0 +1,10 @@
+{
+  "listen": { "host": "127.0.0.1", "port": 7437 },
+  "notify": {
+    "url": "https://ntfy.example.org/my-private-topic",
+    "mode": "ntfy",
+    "token": "",
+    "include_text": false,
+    "lang": "de"
+  }
+}

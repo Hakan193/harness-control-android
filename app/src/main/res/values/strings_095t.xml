@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5: sharing and forwarding: choice of chats, check before sending, result per chat -->
+    <string name="sf_pick_title">Send to…</string>
+    <string name="sf_next">Next</string>
+    <string name="sf_next_n">Next \u00b7 %1$d</string>
+    <string name="sf_ended_reason">Session ended, takes nothing more</string>
+    <string name="sf_to_app">Share to another app</string>
+    <string name="sf_confirm_title">Check before sending</string>
+    <string name="sf_confirm_to">To: %1$s</string>
+    <string name="sf_confirm_text">Text, goes to every chat as a message</string>
+    <string name="sf_confirm_pictures_done">The pictures were checked in the preview.</string>
+    <plurals name="sf_pictures">
+        <item quantity="one">%1$d picture</item>
+        <item quantity="other">%1$d pictures</item>
+    </plurals>
+    <string name="sf_result_sending">Sending…</string>
+    <string name="sf_result_done">Sent</string>
+    <string name="sf_result_partial">Not everything went out</string>
+    <string name="sf_state_waiting">Waiting</string>
+    <string name="sf_state_sending">Sending…</string>
+    <string name="sf_state_done">Sent</string>
+    <string name="sf_state_failed">Not sent: %1$s</string>
+    <string name="sf_state_unsure">Maybe it already arrived: the answer did not come</string>
+    <string name="sf_arrived">It arrived</string>
+    <string name="sf_send_again">Send again</string>
+    <string name="sf_retry_failed">Send the missing ones again</string>
+    <string name="sf_done">Done</string>
+    <string name="sf_offline">No connection to this chat. Pictures and files cannot wait; try again when it is back.</string>
+    <string name="sf_gone">This chat is no longer there.</string>
+    <string name="sf_picture_needs_preview">A picture goes out only through the preview. Choose it as a picture.</string>
+    <string name="sf_too_many">Only %1$d pictures fit in one message; %2$d were left out.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_disconnected_since">disconnected, last state %1$s</string>
+    <string name="status_unchecked">state unchecked</string>
+    <string name="status_unchecked_since">unchecked, last state %1$s</string>
+    <string name="status_ended_at">session ended, %1$s</string>
+    <string name="chat_ended_at">Session ended at %1$s</string>
+</resources>

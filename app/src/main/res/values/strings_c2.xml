@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hold_text_auto">Hands-free mode is on. The microphone is open only while you dictate or wait for the wake word.</string>
+    <string name="hold_auto_off">Auto off</string>
+    <string name="auto_big_start">Auto</string>
+    <string name="auto_big_listen">Recording. Tap to stop.</string>
+    <string name="auto_big_read">Reading. Tap to stop.</string>
+    <string name="auto_big_wake">Tap or say \"%1$s\" to go on.</string>
+    <string name="auto_big_wait">Waiting for the answer.</string>
+    <string name="wake_title">Wake word offline</string>
+    <string name="wake_note">The wake word is recognized on the phone with Vosk (Apache-2.0). No sound leaves the phone while waiting. The speech model (%1$d MB) is loaded once from alphacephei.com, over HTTPS, and checked against a fixed checksum. This is the only network use of this function.</string>
+    <string name="wake_status_ready">Model is on the phone. The wake word works offline.</string>
+    <string name="wake_status_missing">No model yet. Until then the speech recognition of the phone listens for the wake word.</string>
+    <string name="wake_load">Load the model (%1$d MB)</string>
+    <string name="wake_loading">Loading: %1$d MB</string>
+    <string name="wake_err_network">The model could not be loaded. Check the connection and try again.</string>
+    <string name="wake_err_checksum">The loaded file is not the expected one and was thrown away.</string>
+    <string name="wake_err_broken">The model could not be unpacked.</string>
+    <string name="wake_aec">Echo cancellation while listening (works differently from car to car)</string>
+    <string name="wake_keys_note">Media keys: play/pause is the big button, next sends, previous deletes the last sentence, stop stops.</string>
+</resources>

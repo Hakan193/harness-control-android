@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- : mehrere Wege zu einem Server, Kontext-Füllstand einer Sitzung -->
+    <string name="routes_label">Weitere Wege (optional, einer pro Zeile)</string>
+    <string name="routes_hint">Adresse oder Adresse:Port, z. B. eine LAN-, eine Tailscale- oder eine öffentliche Adresse. Werden nach den zwei oberen in dieser Reihenfolge versucht; der zuletzt erfolgreiche zuerst.</string>
+    <string name="routes_bad">Eine Zeile ist keine Adresse (Host oder Host:Port, Port 1 bis 65535).</string>
+    <string name="route_active">Aktiver Weg: %1$s</string>
+    <string name="hostkey_route_title">Host-Key weicht zwischen den Wegen ab</string>
+    <string name="hostkey_route_text">%1$s zeigt einen anderen Host-Key als die übrigen Wege zu diesem Server. Ein Server hat auf jedem Weg denselben Schlüssel, das kann also ein anderer Rechner sein oder jemand dazwischen. Die App verbindet nicht. Adresse prüfen oder den Weg aus dem Server-Eintrag nehmen.</string>
+    <string name="context_label">Kontext %1$d %%</string>
+    <string name="context_label_est">Kontext %1$d %% (geschätzt)</string>
+    <string name="context_title">Kontext dieser Sitzung</string>
+    <string name="context_text">%1$d %% des Kontextfensters sind belegt.</string>
+    <string name="context_text_est">Etwa %1$d %% des Kontextfensters sind belegt (aus dem Transkript gerechnet, nicht von Claude Code gemeldet).</string>
+    <string name="context_hint_warn">Wird voll. /compact fasst das Gespräch zusammen und schafft Platz.</string>
+    <string name="context_hint_full">Fast voll. Claude Code verdichtet bald von selbst; mit /compact jetzt bestimmst du den Zeitpunkt.</string>
+    <string name="context_compact">/compact senden</string>
+</resources>

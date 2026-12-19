@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_send">Done</string>
+    <string name="editor_loading">Loading picture…</string>
+    <string name="editor_failed">This picture cannot be opened.</string>
+    <string name="editor_save_failed">The picture could not be prepared. Try again.</string>
+    <string name="editor_crop">Crop</string>
+    <string name="editor_arrow">Arrow</string>
+    <string name="editor_frame">Frame</string>
+    <string name="editor_free">Draw</string>
+    <string name="editor_redact">Black out</string>
+    <string name="editor_redact_hint">Black out replaces the pixels for good. Location and camera data are always removed when sending.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_k_update_title">Neue Version %1$s verfügbar (Server)</string>
+    <string name="fs_k_update_install">Herunterladen und installieren</string>
+    <string name="fs_k_update_later">Später</string>
+    <string name="fs_k_update_err_checksum">Die Prüfsumme der geladenen Datei stimmt nicht. Die Datei wurde verworfen.</string>
+    <string name="fs_k_update_err_signature">Signatur passt nicht. Die Datei stammt nicht vom selben Herausgeber und wurde verworfen.</string>
+    <string name="fs_k_update_err_network">Herunterladen fehlgeschlagen. Verbindung prüfen und noch einmal versuchen.</string>
+    <string name="fs_k_update_err_other">Herunterladen fehlgeschlagen. Der Server hat die Datei nicht herausgegeben.</string>
+</resources>

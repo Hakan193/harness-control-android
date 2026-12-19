@@ -1,0 +1,41 @@
+Harness Control
+Copyright 2026 The Harness Control Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes software developed by third parties, each under its own license:
+- ConnectBot sshlib (org.connectbot.sshlib) - Apache-2.0 - https://github.com/connectbot/cbssh
+- ConnectBot termlib (org.connectbot:termlib) - Apache-2.0 - https://github.com/connectbot/termlib
+  (uses libvterm, MIT license)
+- AndroidX, Jetpack Compose, Kotlin, kotlinx.coroutines - Apache-2.0
+- Bouncy Castle (org.bouncycastle:bcprov-jdk18on 1.80.2) - Bouncy Castle Licence (MIT style, compatible with Apache-2.0) - https://www.bouncycastle.org/licence.html
+  (only the lightweight Argon2id generator is used, for the backup password)
+- Geist and Bricolage Grotesque (fonts, converted from the variable web fonts) - SIL Open Font License 1.1 (OFL) -
+  https://github.com/vercel/geist-font , https://github.com/ateliertriay/bricolage ; the licence text is in
+  app/src/main/assets/licenses/OFL.txt and ships inside the app. Fonts are not sold by themselves; the app only embeds them.
+- Literata (variable font, converted from the latin web font file) and Geist Mono (variable) - SIL Open Font License 1.1 (OFL) - https://github.com/googlefonts/literata , https://github.com/vercel/geist-font ; same licence text (app/src/main/assets/licenses/OFL.txt). Literata carries the answers, headings and names (look "Ruhe", 0.9.5); Geist Mono the code.
+- Material Icons / Material Symbols "Rounded" (androidx.compose.material:material-icons-extended, icons by Google) - Apache-2.0 - https://github.com/google/material-design-icons (the one icon family of the app; also listed in the About dialog)
+- ZXing core (com.google.zxing:core 3.5.3) - Apache-2.0 - https://github.com/zxing/zxing (makes and reads QR codes)
+- AndroidX CameraX (camera-camera2, camera-lifecycle, camera-view) - Apache-2.0 (live scan of a QR code)
+- Ktor I/O (io.ktor:ktor-io-jvm) - Apache-2.0 (byte channels used with sshlib's stream forwarding)
+- AndroidX Macrobenchmark (androidx.benchmark:benchmark-macro-junit4 1.5.0, androidx.test.ext:junit 1.3.0) - Apache-2.0 - only in the test module macrobenchmark/ (measuring and generating a baseline profile); not in the APK. AndroidX ProfileInstaller 1.4.0 (Apache-2.0) is in the APK already (through Compose).
+- Conscrypt (org.conscrypt:conscrypt-android 2.10.0) - Apache-2.0 - https://github.com/google/conscrypt (its native part is based on BoringSSL)
+- UnifiedPush connector (org.unifiedpush.android:connector 3.3.6) - Apache-2.0 - https://github.com/UnifiedPush/android-connector
+- Vosk (com.alphacephei:vosk-android 0.3.75) - Apache-2.0 - https://github.com/alphacep/vosk-api (offline wake word). The speech models are NOT part of the app: a small Vosk model is downloaded
+  from https://alphacephei.com/vosk/models only when the user asks for it, and its SHA-256 is checked; those models are published under Apache-2.0 by their authors.
+  The native library `libvosk.so` in the APK is built from Vosk and Kaldi and also contains code from OpenBLAS and CLAPACK (their names are in the library's strings); these parts belong to the native Vosk/Kaldi library and their licences are the upstream ones, see https://github.com/alphacep/vosk-api . The licence texts of these parts were not read for this notice.
+- JNA (net.java.dev.jna:jna 5.18.1) - dual licensed "Apache-2.0 OR LGPL-2.1-or-later"; this project uses and distributes it under the Apache-2.0 option - https://github.com/java-native-access/jna
+- Google Tink (com.google.crypto.tink:tink 1.24.0), Gson 2.13.2, Material Components (com.google.android.material:material 1.14.0), JSpecify 1.0.0, kotlinx-io, KotlinCrypto, Ktor 3.6.2, kyber-kmp / keccak (asia.hombre) - Apache-2.0
+- AndroidX CameraX contains libyuv (BSD-3-Clause) - https://chromium.googlesource.com/libyuv/libyuv/
+- Protocol Buffers Java (com.google.protobuf:protobuf-java 4.33.6) - BSD-3-Clause - https://github.com/protocolbuffers/protobuf
+- SLF4J (org.slf4j:slf4j-api, slf4j-nop 2.0.20) - MIT - https://www.slf4j.org
+- Kaitai Struct runtime (io.kaitai:kaitai-struct-runtime 0.11) - MIT - https://kaitai.io
+- KStateMachine (io.github.nsk90:kstatemachine-jvm 0.39.1) - Boost Software License 1.0 - https://github.com/KStateMachine/kstatemachine
+- jBCrypt as packaged by ConnectBot (org.connectbot:jbcrypt 1.0.2) - ISC - https://github.com/connectbot/jbcrypt
+- Gradle wrapper (gradle/wrapper/gradle-wrapper.jar, gradlew, gradlew.bat; Gradle 9.9.4) - Apache-2.0 - https://gradle.org
+- Test-only, not in the APK: JUnit 4.13.2 (EPL-1.0), Hamcrest core 1.3 (BSD-3-Clause), Robolectric 4.14.1 (MIT), kotlinx-coroutines-test 1.11.0 (Apache-2.0),
+  org.json:json 20240303 (declared "Public Domain" in its POM).
+- Server (`server/`): Python standard library only; no third-party code.
+
+The complete list of libraries that end up in the release APK, with versions and package URLs, is made by `./gradlew sbom` (CycloneDX).
+The colour palette, the icon and all texts are the project's own.

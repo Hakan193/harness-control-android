@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="t1b_chip">Änderungen (%1$d Dateien, +%2$d −%3$d)</string>
+    <string name="t1b_chip_one">Änderungen (1 Datei, +%1$d −%2$d)</string>
+    <string name="t1b_title">Änderungen dieser Antwort</string>
+    <string name="t1b_loading">Lädt …</string>
+    <string name="t1b_unreadable">Die Änderungen dieser Antwort lassen sich nicht lesen (keine Verbindung, oder der Ordner ist weg).</string>
+    <string name="t1b_reset">Auf Stand vor dieser Antwort zurücksetzen</string>
+    <string name="t1b_reset_title">Auf Stand vor dieser Antwort zurücksetzen?</string>
+    <string name="t1b_reset_text">Diese Dateien gehen zurück auf den Stand vor dieser Antwort:</string>
+    <string name="t1b_reset_safe">Commits und Zweig bleiben unberührt. Spätere eigene Änderungen an diesen Dateien gehen verloren; der jetzige Stand der geänderten Dateien wird einmal in git aufgehoben (refs/hc/turns/%1$s/undo-%2$d).</string>
+    <string name="t1b_reset_new">Auch die neuen Dateien dieser Antwort entfernen (%1$d):</string>
+    <string name="t1b_reset_only_new">Diese Antwort hat nur neue Dateien angelegt. Sie bleiben, solange das Häkchen fehlt.</string>
+    <string name="t1b_reset_yes">Zurücksetzen</string>
+    <string name="t1b_reset_done">Zurückgesetzt.</string>
+    <string name="t1b_reset_failed">Das Zurücksetzen ist fehlgeschlagen: %1$s</string>
+</resources>

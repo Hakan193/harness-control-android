@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat operation, sharing, push (package E) -->
+    <string name="chat_notice_done">Done</string>
+    <string name="notice_allow">Allow</string>
+    <string name="notice_deny">Deny</string>
+
+    <string name="e_slash_open">Commands</string>
+    <string name="e_slash_title">Commands</string>
+    <string name="e_slash_own">own</string>
+    <string name="e_slash_arg">Word after the command</string>
+    <string name="e_slash_run">Run</string>
+    <string name="e_slash_model">Choose the model:</string>
+    <string name="e_slash_model_menu">Show the model menu</string>
+    <string name="e_slash_nothing">The session shows nothing for this.</string>
+
+    <string name="e_wait_offline">Waits for the connection</string>
+    <string name="e_wait_sending">Is being sent</string>
+    <string name="e_wait_busy">Is sent as soon as the assistant is free</string>
+    <string name="e_wait_refused">%1$s</string>
+    <string name="e_wait_edit">Edit</string>
+    <string name="e_wait_delete">Delete the waiting message</string>
+    <string name="e_stop_and_send">Stop and send this instead</string>
+
+    <string name="e_swipe_allow">Allowed in 3 seconds</string>
+    <string name="e_swipe_deny">Denied in 3 seconds</string>
+    <string name="e_swipe_undo">Undo</string>
+
+    <string name="e_term_view">Terminal in the chat</string>
+    <string name="e_term_open">Open the terminal</string>
+
+    <string name="e_select">Select messages</string>
+    <string name="e_selected">%1$d selected</string>
+    <string name="e_select_message">Select this message</string>
+    <string name="e_select_copy">Copy the selected messages</string>
+    <string name="e_select_share">Share the selected messages</string>
+
+    <string name="e_share_title">Share into a chat</string>
+    <string name="e_share_text">Text: %1$s</string>
+    <string name="e_share_pick">Which chat gets it?</string>
+    <string name="e_share_none">No chat is connected. Connect a server first, then share again.</string>
+    <string name="e_share_send">Send</string>
+    <plurals name="e_share_files">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+
+    <string name="e_push_title">Push without Google</string>
+    <string name="e_push_intro">With a UnifiedPush app on this phone (for example ntfy) the server can notify you while this app is closed. Nothing goes through Google. A push says only that a reply or a question is there and in which chat, never what it says.</string>
+    <string name="e_push_no_distributor">No UnifiedPush app found. Install one, for example ntfy, then come back.</string>
+    <string name="e_push_enable">Turn on</string>
+    <string name="e_push_on">On. Put this into channel.json on the server:</string>
+    <string name="e_push_copy">Copy</string>
+    <string name="e_push_off">Turn off</string>
+    <string name="e_push_failed">Did not work (%1$s)</string>
+    <string name="e_help_title">Operating the chat</string>
+    <string name="e_help_text">Commands: the button with the angle brackets next to the field lists every slash command of the tool; typing &quot;/&quot; in the field suggests them. /model asks for the model.\nWaiting: a message written without a connection, or while the tool is busy, waits above the field and goes out by itself. There you can edit or delete it.\nLong press on Send while the assistant works: stops it and sends your text instead.\nQuestions with yes and no: swipe right for yes, left for no; you have 3 seconds to take it back. A notification may carry the two buttons for harmless read-only questions.\nMenu, Terminal in the chat: shows the last lines of the session screen (off until you switch it on).\nMenu, Select messages: tick messages, then copy or share them; pictures and files go along.\nFrom other apps: pick Harness Control in the share menu of the system, then the chat.\nPush without Google: in the side menu.</string>
+    <string name="e_tour_step">Step %1$d of %2$d</string>
+    <string name="e_tour_skip">Skip</string>
+    <string name="e_tour_next">Next</string>
+    <string name="e_tour_done">Done</string>
+    <string name="e_tour1_title">Add a server</string>
+    <string name="e_tour1_text">Your assistants run on your own server. Open the side menu, choose Servers, then Add server: scan the QR code that the server shows, or type its address and your user name. The app asks before it trusts the server\'s fingerprint.</string>
+    <string name="e_tour2_title">Chat with your assistant</string>
+    <string name="e_tour2_text">Open a chat from the list and write like in a messenger. Questions from the assistant come as buttons. The button with the angle brackets lists its commands, the paper clip sends a picture or a file, and a message written without a connection waits and goes out by itself.</string>
+    <string name="e_tour3_title">Hands free</string>
+    <string name="e_tour3_text">In the menu of a chat, Auto mode listens and reads the answers aloud, so you can work while you walk or drive. Every screen has a question mark with a short explanation and an example.</string>
+</resources>

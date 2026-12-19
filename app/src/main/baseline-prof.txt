@@ -1,0 +1,13 @@
+# Baseline profile of Harness Control, 0.9.5 (stop-gap, written by hand from the code, NOT measured).
+# Why: the 0.9.4 release APK carries assets/dexopt/baseline.prof (11 975 bytes) with the profiles of the libraries only; no class of the app itself is in it, so the
+# first start, the first chat and the first scroll run interpreted / JIT until ART has seen them often enough. These rules ask for ahead-of-time compilation of
+# the code on that path: H = hot, S = startup, P = post startup. Wildcards: ** matches across packages, * within one name.
+# Replace by a generated profile as soon as one exists: macrobenchmark/ (BaselineProfileGenerator), see macrobenchmark/README-lauf.txt.
+HSPLio/harnesscontrol/app/MainActivity;->**(**)**
+HSPLio/harnesscontrol/app/ui/**;->**(**)**
+HSPLio/harnesscontrol/app/chat/**;->**(**)**
+HSPLio/harnesscontrol/app/md/**;->**(**)**
+HSPLio/harnesscontrol/app/core/ClockModel;->**(**)**
+HSPLio/harnesscontrol/app/core/Uhrwerk**;->**(**)**
+HSPLio/harnesscontrol/app/core/Chat**;->**(**)**
+Lio/harnesscontrol/app/**;

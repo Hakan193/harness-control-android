@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="t1a_worktree">Own working copy</string>
+    <string name="t1a_worktree_hint">The session gets its own folder and branch (git worktree) next to the repository. Only what is committed is in it. Off by default.</string>
+    <string name="t1a_wt_norepo">The folder is not in a git repository, so there is no working copy to make. Switch \"Own working copy\" off or choose another folder.</string>
+    <string name="t1a_wt_exists">A working copy with this name exists already. Choose another session name.</string>
+    <string name="t1a_wt_branch">A branch hc/… with this name exists already. Choose another session name.</string>
+    <string name="t1a_wt_failed">The working copy could not be made.</string>
+    <string name="t1a_wt_nofolder">The folder does not exist on the server.</string>
+    <string name="t1a_push">Push…</string>
+    <string name="t1a_pr">Pull request…</string>
+    <string name="t1a_push_title">Push branch?</string>
+    <string name="t1a_pr_title">Open pull request?</string>
+    <string name="t1a_what_push">Pushes the branch %1$s to %2$s (%3$s). Nothing else is sent, nothing is forced.</string>
+    <string name="t1a_what_pr">Pushes the branch %1$s to %2$s (%3$s) if it is not there yet, and opens a pull request with gh.</string>
+    <string name="t1a_target">Target: %1$s</string>
+    <string name="t1a_target_default">Target: the default branch of the repository</string>
+    <string name="t1a_commits">Commits (%1$d)</string>
+    <string name="t1a_no_commits">No commits to send.</string>
+    <string name="t1a_more">Only the newest are shown.</string>
+    <string name="t1a_pr_name">Title</string>
+    <string name="t1a_hooks">Run the hooks of the repository (pre-push)</string>
+    <string name="t1a_do_push">Push</string>
+    <string name="t1a_do_pr">Push and open</string>
+    <string name="t1a_gh_missing">gh (GitHub CLI) is not installed on the server. Install it and run \"gh auth login\" there to open pull requests from here.</string>
+    <string name="t1a_gh_nologin">gh is not logged in on the server. Run \"gh auth login\" there.</string>
+    <string name="t1a_no_remote">This branch has no remote, or the head is not on a branch: nothing to send.</string>
+    <string name="t1a_pushed">Pushed.</string>
+    <string name="t1a_pr_opened">Pull request opened: %1$s</string>
+    <string name="t1a_open">Open</string>
+    <string name="t1a_working">Working…</string>
+    <string name="t1a_failed">It did not work:</string>
+</resources>

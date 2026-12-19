@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Punkt 9: der Tresor in der Sicherung -->
+    <string name="fs_s_backup_vault">Tresor in die Sicherung aufnehmen</string>
+    <string name="fs_s_backup_vault_note">Der Tresor bekommt ein eigenes Passwort, getrennt von dem der Datei. Er ist für sich versiegelt: Ohne dieses Passwort kann ihn niemand lesen, auch nicht mit dem Passwort der Sicherung. Ohne Passwort bleibt der Tresor aus der Sicherung heraus.</string>
+    <string name="fs_s_backup_vault_pw">Passwort für den Tresor</string>
+    <string name="fs_s_backup_vault_pw2">Tresor-Passwort wiederholen</string>
+    <string name="fs_s_import_vault">Diese Sicherung enthält einen Tresor. Gib sein Passwort ein, um ihn zu übernehmen. Feld leer lassen: Einspielen ohne Tresor.</string>
+    <string name="fs_s_import_vault_wrong">Das Tresor-Passwort stimmt nicht, oder der Tresor ist beschädigt. Es wurde nichts verändert.</string>
+    <string name="fs_s_import_vault_done">Tresor: %1$d Einträge übernommen. Jeder fragt nach deinem Fingerabdruck.</string>
+    <string name="fs_s_import_vault_out">Der Tresor wurde nicht übernommen (kein Passwort).</string>
+    <!-- point 10: the app lock from the factory -->
+    <string name="fs_s_lock_ask_title">App-Sperre einschalten?</string>
+    <string name="fs_s_lock_ask_text">Die App-Sperre deckt die ganze App ab, wenn sie eine Weile nicht im Bild war, und fragt nach Fingerabdruck oder Bildschirmsperre. Deine Sitzungen laufen weiter. In den Einstellungen kannst du sie wieder ausschalten.</string>
+    <string name="fs_s_lock_ask_yes">Ja, einschalten</string>
+    <string name="fs_s_lock_ask_no">Nicht jetzt</string>
+    <string name="fs_s_lock_setup_title">Erst eine Bildschirmsperre einrichten</string>
+    <string name="fs_s_lock_setup_text">Dieses Handy hat noch keine Bildschirmsperre (PIN, Muster oder Fingerabdruck). Ohne sie würde die App-Sperre nichts schützen. Richte in den Systemeinstellungen eine ein und schalte dann die App-Sperre ein.</string>
+    <string name="fs_s_lock_setup_open">Einstellungen öffnen</string>
+    <!-- Punkt 15: Vorlese-Tempo -->
+    <string name="fs_s_rate_title">Vorlese-Tempo</string>
+    <string name="fs_s_rate_value">%1$sfach</string>
+    <!-- point 20 -->
+    <string name="fs_s_paste">Einfügen</string>
+    <!-- point 24: shortcuts of the app icon -->
+    <string name="fs_s_sc_new_short">Neuer Chat</string>
+    <string name="fs_s_sc_new_long">Neuen Chat beginnen</string>
+    <string name="fs_s_sc_last_short">Letzter Chat</string>
+    <string name="fs_s_sc_last_long">Letzten Chat öffnen</string>
+    <string name="fs_s_sc_term_short">Terminal</string>
+    <string name="fs_s_sc_term_long">Terminal öffnen</string>
+    <!-- Punkt 16/17/19/21: die Einstellungen-Seite -->
+    <string name="fs_s_settings_title">Einstellungen</string>
+    <string name="fs_s_set_voice">Stimme und Sprache</string>
+    <string name="fs_s_set_lock">App-Sperre</string>
+    <string name="fs_s_set_background">Hintergrund der Chats</string>
+    <string name="fs_s_set_display">Aussehen der App</string>
+    <string name="fs_s_set_notifications">Benachrichtigungen</string>
+    <string name="fs_s_set_backup">Sicherung</string>
+    <string name="fs_s_set_security">Sicherheit</string>
+    <string name="fs_s_set_terminal">Terminal</string>
+    <string name="fs_s_set_about">Über die App</string>
+    <string name="fs_s_set_notifications_open">Seite der Benachrichtigungen öffnen</string>
+    <string name="fs_s_set_background_open">Hintergrund für alle Chats wählen</string>
+    <string name="fs_s_theme_system">Wie am Handy eingestellt</string>
+    <string name="fs_s_theme_light">Hell</string>
+    <string name="fs_s_theme_dark">Dunkel</string>
+    <string name="fs_s_hide_preview">Vorschau im App-Wechsler und in Bildschirmfotos verbergen</string>
+    <string name="fs_s_hide_preview_hint">Aus: Bildschirmfotos der App sind erlaubt. Der Tresor und die App-Sperre verbergen die Vorschau ohnehin.</string>
+    <string name="fs_s_term_font_value">Schriftgröße: %1$s</string>
+    <string name="fs_s_term_font_smaller">Kleiner</string>
+    <string name="fs_s_term_font_larger">Größer</string>
+    <string name="fs_s_term_font_hint">Das Zwei-Finger-Zoomen im Terminal stellt dieselbe Größe ein, und sie bleibt erhalten.</string>
+    <!-- 0.9.2: page "Funktionen" -->
+    <string name="fs_s_set_functions">Funktionen</string>
+    <string name="fs_s_functions_hint">Jede Zusatzfunktion lässt sich hier einzeln abschalten. Ab Werk sind alle an.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- package B: Codex setup, first-start dialogs, secret requests -->
+    <string name="codex_hooks_installed">The Codex hooks are set up. Codex asks once to review them: type /hooks in the terminal and trust them.</string>
+    <string name="codex_hooks_failed">The Codex hooks could not be set up (the settings file has an unexpected form). Nothing was changed.</string>
+    <string name="first_start_note">This question belongs to the tool\'s first start. It is shown here only; answer it in the terminal.</string>
+    <string name="secret_ask_note">The value never goes through the chat or the service: the app writes it into the file itself.</string>
+    <string name="secret_result_ok">Written. The AI only learns that it worked.</string>
+    <string name="secret_result_failed">The value could not be written to the server.</string>
+    <string name="secret_result_missing">There is no such value in the vault.</string>
+    <string name="secret_result_cancelled">The fingerprint check was cancelled, nothing was written.</string>
+</resources>

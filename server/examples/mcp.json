@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "harness-control": {
+      "command": "hc-mcp",
+      "args": [],
+      "env": { "HC_SESSION": "${HC_SESSION}", "HC_SECRET": "${HC_SECRET}" }
+    }
+  }
+}

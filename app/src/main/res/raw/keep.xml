@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The labels of the switches on the page "Funktionen" are looked up by name (SettingsScreen getIdentifier "fn_<key>"): the resource shrinker of the release build must not drop them. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/fn_*" />

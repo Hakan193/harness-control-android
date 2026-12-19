@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feinschliff Block C: Chat-Bildschirm -->
+    <string name="fs_c_to_bottom">Zur neuesten Nachricht</string>
+    <string name="fs_c_new_below">%1$d neu</string>
+    <string name="fs_c_draft">Entwurf: %1$s</string>
+    <string name="fs_c_waiting">Wartet auf dich: %1$s</string>
+    <string name="fs_c_search_menu">Im Chat suchen</string>
+    <string name="fs_c_search_hint">In diesem Chat suchen</string>
+    <string name="fs_c_search_count">%1$d von %2$d</string>
+    <string name="fs_c_search_none">Kein Treffer</string>
+    <string name="fs_c_search_older">Voriger Treffer (älter)</string>
+    <string name="fs_c_search_newer">Nächster Treffer (neuer)</string>
+    <string name="fs_c_search_close">Suche schließen</string>
+    <string name="fs_c_msg_menu">Nachrichtenmenü</string>
+    <string name="fs_c_msg_copy">Kopieren</string>
+    <string name="fs_c_msg_reply">Antworten</string>
+    <string name="fs_c_msg_forward">Weiterleiten</string>
+    <string name="fs_c_msg_read_from">Ab hier vorlesen</string>
+    <string name="fs_c_msg_mark">Text markieren</string>
+    <string name="fs_c_msg_mark_done">Markieren beenden</string>
+    <string name="fs_c_swipe_reply">Antworten</string>
+    <string name="fs_c_viewer_close">Bild schließen</string>
+    <string name="fs_c_viewer_share">Teilen</string>
+    <string name="fs_c_viewer_save">Speichern</string>
+    <string name="fs_c_viewer_open">Öffnen mit</string>
+    <string name="fs_c_viewer_page">Bild %1$d von %2$d</string>
+    <string name="fs_c_viewer_loading">Bild wird geladen</string>
+    <string name="fs_c_viewer_failed">Das Bild konnte nicht geladen werden</string>
+    <string name="fs_c_loading">Nachrichten werden geladen</string>
+    <string name="fs_c_answer">Antwort</string>
+    <string name="fs_c_me">Du</string>
+    <string name="fs_c_help">Lange auf eine Nachricht drücken: kopieren, antworten, weiterleiten, vorlesen oder Text markieren. Ein Tipp auf ein Bild zeigt es groß: mit zwei Fingern oder Doppeltipp vergrößern, wischen für das nächste Bild. Mit einer Tastatur mit Tasten sendet Enter, Umschalt+Enter beginnt eine neue Zeile. Was du getippt hast, bleibt im Feld, wenn du den Chat verlässt; die Chatliste zeigt es als \"Entwurf\".</string>
+</resources>

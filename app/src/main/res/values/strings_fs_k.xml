@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_k_update_title">New version %1$s available (server)</string>
+    <string name="fs_k_update_install">Download and install</string>
+    <string name="fs_k_update_later">Later</string>
+    <string name="fs_k_update_err_checksum">The checksum of the downloaded file does not match. The file was discarded.</string>
+    <string name="fs_k_update_err_signature">Signature does not match. The file is not from the same publisher and was discarded.</string>
+    <string name="fs_k_update_err_network">Download failed. Check the connection and try again.</string>
+    <string name="fs_k_update_err_other">Download failed. The server did not hand out the file.</string>
+</resources>

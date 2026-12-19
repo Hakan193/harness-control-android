@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Beschriftungen der Schalter auf der Seite "Funktionen" (Ressourcenname fn_<key>); gleich dem deutschen Titel der Liste -->
+    <string name="fn_a_f5_animationen">Einblend-Animationen im Chat</string>
+    <string name="fn_a_w10_diff_zitat">Änderungen: Codezeile antippen übernimmt sie als Zitat</string>
+    <string name="fn_a_w5_nachrichten">Nachrichten: Zitat springt zum Original, Anheften, Datumsleiste</string>
+    <string name="fn_a_w6_sprachnachricht">Sprachnachricht: halten, nach oben sperren, nach links abbrechen</string>
+    <string name="fn_b_haptik">Haptische Rückmeldung bei Zurück-Wisch, Bild schließen und Auswahlkästchen</string>
+    <string name="fn_b_uebergaenge">Übergänge zwischen den Seiten (Schieben, Zurück-Vorschau)</string>
+    <string name="fn_b_uhrwerk">Uhrwerk im Chat-Hintergrund bewegen</string>
+    <string name="fn_c_w1_taetigkeit">Was der Agent gerade tut (Werkzeug-Zeile im Chat und in der Liste)</string>
+    <string name="fn_c_w2_statusleiste">Live-Anzeige in der Statusleiste mit Stopp-Knopf</string>
+    <string name="fn_c_w3_liste">Chatliste: wartet auf dich, Filter, Archiv, ungelesen, Suche in allen Chats</string>
+    <string name="fn_c_w4_android">Android-Anbindung: Unterhaltungen, Teilen-Ziel, Widget, Blasen</string>
+    <string name="fn_c_w8_kosten">Kosten und Dauer je Sitzung</string>
+    <string name="fn_c_w9_planen">Nachrichten planen (zeitversetzt senden)</string>
+</resources>

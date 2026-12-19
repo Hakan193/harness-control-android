@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- : the vault in a backup -->
+    <string name="fs_s_backup_vault">Include the vault in the backup</string>
+    <string name="fs_s_backup_vault_note">The vault gets its own password, separate from the one of the file. It is sealed on its own: without this password nobody can read it, not even with the backup password. Without a password the vault stays out of the backup.</string>
+    <string name="fs_s_backup_vault_pw">Password for the vault</string>
+    <string name="fs_s_backup_vault_pw2">Repeat the vault password</string>
+    <string name="fs_s_import_vault">This backup contains a vault. Type its password to take it over. Leave the field empty to import without the vault.</string>
+    <string name="fs_s_import_vault_wrong">The vault password is wrong or the vault is damaged. Nothing was changed.</string>
+    <string name="fs_s_import_vault_done">Vault: %1$d entries taken over. Each one asks for your fingerprint.</string>
+    <string name="fs_s_import_vault_out">The vault was not taken over (no password).</string>
+    <!-- point 10: the app lock from the factory -->
+    <string name="fs_s_lock_ask_title">Switch the app lock on?</string>
+    <string name="fs_s_lock_ask_text">The app lock covers the whole app when it has been out of sight for a while, and asks for your fingerprint or screen lock. Your sessions keep running. You can switch it off again in the settings.</string>
+    <string name="fs_s_lock_ask_yes">Yes, switch on</string>
+    <string name="fs_s_lock_ask_no">Not now</string>
+    <string name="fs_s_lock_setup_title">Set up a screen lock first</string>
+    <string name="fs_s_lock_setup_text">This phone has no screen lock yet (PIN, pattern or fingerprint). Without one the app lock would protect nothing. Set one up in the system settings, then switch the app lock on.</string>
+    <string name="fs_s_lock_setup_open">Open settings</string>
+    <!-- point 15: reading speed -->
+    <string name="fs_s_rate_title">Reading speed</string>
+    <string name="fs_s_rate_value">%1$sx</string>
+    <!-- point 20 -->
+    <string name="fs_s_paste">Paste</string>
+    <!-- point 24: shortcuts of the app icon -->
+    <string name="fs_s_sc_new_short">New chat</string>
+    <string name="fs_s_sc_new_long">Start a new chat</string>
+    <string name="fs_s_sc_last_short">Last chat</string>
+    <string name="fs_s_sc_last_long">Open the last chat</string>
+    <string name="fs_s_sc_term_short">Terminal</string>
+    <string name="fs_s_sc_term_long">Open the terminal</string>
+    <!-- point 16/17/19/21: the settings page -->
+    <string name="fs_s_settings_title">Settings</string>
+    <string name="fs_s_set_voice">Voice and language</string>
+    <string name="fs_s_set_lock">App lock</string>
+    <string name="fs_s_set_background">Chat background</string>
+    <string name="fs_s_set_display">Look of the app</string>
+    <string name="fs_s_set_notifications">Notifications</string>
+    <string name="fs_s_set_backup">Backup</string>
+    <string name="fs_s_set_security">Security</string>
+    <string name="fs_s_set_terminal">Terminal</string>
+    <string name="fs_s_set_about">About the app</string>
+    <string name="fs_s_set_notifications_open">Open the notifications page</string>
+    <string name="fs_s_set_background_open">Choose the background for all chats</string>
+    <string name="fs_s_theme_system">As the phone is set</string>
+    <string name="fs_s_theme_light">Light</string>
+    <string name="fs_s_theme_dark">Dark</string>
+    <string name="fs_s_hide_preview">Hide the preview in the app switcher and in screenshots</string>
+    <string name="fs_s_hide_preview_hint">Off: screenshots of the app are allowed. The vault and the app lock hide the preview anyway.</string>
+    <string name="fs_s_term_font_value">Font size: %1$s</string>
+    <string name="fs_s_term_font_smaller">Smaller</string>
+    <string name="fs_s_term_font_larger">Larger</string>
+    <string name="fs_s_term_font_hint">The two-finger pinch in the terminal sets the same size and it is kept.</string>
+    <!-- 0.9.2: page "Funktionen" -->
+    <string name="fs_s_set_functions">Functions</string>
+    <string name="fs_s_functions_hint">Every extra function can be switched off here. All are on from the factory.</string>
+</resources>

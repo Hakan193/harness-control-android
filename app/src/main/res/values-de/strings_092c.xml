@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.9.2 Paket C: Live-Anzeige, Werkzeug-Zeile, Listen-Zusätze, Kosten, geplante Nachrichten, Widget -->
+<resources>
+    <string name="c092_live_channel">Live-Anzeige</string>
+    <string name="c092_live_working">Arbeitet</string>
+    <string name="c092_live_done">Fertig</string>
+    <string name="c092_live_failed">Fehlgeschlagen</string>
+    <string name="c092_live_aborted">Abgebrochen</string>
+    <string name="c092_live_short">aktiv</string>
+    <string name="c092_live_stop">Stopp</string>
+    <string name="c092_tool_read">Liest</string>
+    <string name="c092_tool_edit">Ändert</string>
+    <string name="c092_tool_write">Schreibt</string>
+    <string name="c092_tool_run">Führt aus</string>
+    <string name="c092_tool_search">Sucht</string>
+    <string name="c092_tool_web">Ruft ab</string>
+    <string name="c092_tool_task">Delegiert</string>
+    <string name="c092_list_waiting">Wartet auf dich (%1$d)</string>
+    <string name="c092_f_all">Alle</string>
+    <string name="c092_f_unread">Ungelesen</string>
+    <string name="c092_f_waiting">Wartet</string>
+    <string name="c092_f_working">Arbeitet</string>
+    <string name="c092_f_archive">Archiv</string>
+    <string name="c092_archive">Archivieren</string>
+    <string name="c092_unarchive">Aus dem Archiv holen</string>
+    <string name="c092_mark_unread">Als ungelesen markieren</string>
+    <string name="c092_mark_read">Als gelesen markieren</string>
+    <string name="c092_cost_cost">\u2248 %1$s</string>
+    <string name="c092_cost_title">Kosten und Dauer</string>
+    <string name="c092_cost_hint">Die Kosten sind eine Schätzung von Claude Code zum Listenpreis und können von der Rechnung abweichen. Kosten und Dauer kommen aus der Statuszeile der Sitzung.</string>
+    <string name="c092_cost_none">Die Statuszeile dieser Sitzung meldet keine Kosten, angezeigt wird nur die Dauer.</string>
+    <string name="c092_dur_status">Laufzeit: %1$s.</string>
+    <string name="c092_dur_chat">%1$s seit der ersten Nachricht dieses Chats (die Sitzung meldet keine Laufzeit).</string>
+    <string name="c092_sched_button">Für später planen</string>
+    <string name="c092_sched_title">Später senden</string>
+    <string name="c092_sched_p0">In 30 Minuten</string>
+    <string name="c092_sched_p1">In 1 Stunde</string>
+    <string name="c092_sched_p2">Heute Abend</string>
+    <string name="c092_sched_p3">Nächster Morgen</string>
+    <string name="c092_sched_pick">Datum und Uhrzeit wählen\u2026</string>
+    <string name="c092_sched_next">Weiter</string>
+    <string name="c092_sched_set">Planen</string>
+    <string name="c092_sched_at">Geplant für %1$s</string>
+    <string name="c092_sched_soon">Diese Zeit ist zu nah oder schon vorbei.</string>
+    <string name="c092_sched_far">Höchstens 30 Tage im Voraus.</string>
+    <string name="c092_sched_guard">Dieser Text enthält ein Geheimnis oder einen gefährlichen Befehl. Bitte von Hand senden, dann wird gefragt.</string>
+    <string name="c092_widget_desc">Chats, die arbeiten, und Chats, die auf dich warten</string>
+    <plurals name="c092_widget_working">
+        <item quantity="one">%d Chat arbeitet</item>
+        <item quantity="other">%d Chats arbeiten</item>
+    </plurals>
+    <plurals name="c092_widget_waiting">
+        <item quantity="one">%d Chat wartet auf dich</item>
+        <item quantity="other">%d Chats warten auf dich</item>
+    </plurals>
+</resources>

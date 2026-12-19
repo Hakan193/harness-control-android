@@ -1,0 +1,7 @@
+
+ Autocompact now defaults to 400k tokens
+
+ Long conversations are compacted automatically once they reach 400k tokens.
+ You can change this with /config.
+
+ Press Enter to continue

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="c_err_key_rejected">Der Anbieter hat den Schlüssel nicht angenommen. Prüfe Schlüssel und Webadresse unter \"Sprache und Stimme\".</string>
+    <string name="c_err_service">Der Anbieter hat mit einem Fehler geantwortet. Prüfe Modell, Stimme und Webadresse unter \"Sprache und Stimme\".</string>
+    <string name="c_err_too_long">Die Aufnahme ist für den Anbieter zu lang.</string>
+
+    <string name="c_dict_provider">Anbieter fürs Diktat</string>
+    <string name="c_speech_provider">Stimme beim Vorlesen</string>
+    <string name="c_dict_phone">Erkennung des Handys (ohne Schlüssel)</string>
+    <string name="c_speech_phone">Sprachausgabe des Handys (ohne Schlüssel)</string>
+    <string name="c_provider_add">Anbieter hinzufügen</string>
+    <string name="c_provider_edit">Anbieter bearbeiten</string>
+    <string name="c_provider_delete">Diesen Anbieter samt Schlüssel löschen</string>
+    <string name="c_key_saved">Schlüssel gespeichert</string>
+    <string name="c_no_key">noch kein Schlüssel</string>
+    <string name="c_dict_fallback">Dieser Anbieter ist noch nicht benutzbar (Schlüssel, Adresse oder Modell fehlt). Bis dahin erkennt das Handy.</string>
+    <string name="c_speech_fallback">Dieser Anbieter ist noch nicht benutzbar (Schlüssel, Adresse oder Modell fehlt). Bis dahin liest die Sprachausgabe des Handys.</string>
+    <string name="c_dict_cloud_note">Bei einem Anbieter geht der Ton des Diktats mit deinem eigenen Schlüssel an dessen Server. Diese App speichert keine Aufnahme. Der Wunsch nach der Erkennung ohne Internet (oben) geht vor: dann hört das Handy zu.</string>
+    <string name="c_speech_cloud_note">Bei einem Anbieter geht der vorgelesene Text mit deinem eigenen Schlüssel an dessen Server. Ohne Schlüssel liest die Sprachausgabe des Handys.</string>
+    <string name="c_more_voices">Weitere Stimmen: System-Sprachausgabe wählen</string>
+    <string name="c_more_voices_note">Piper-Stimmen: Installiere eine Sprachausgabe, die sie anbietet (zum Beispiel SherpaTTS aus F-Droid), und wähle sie als Sprachausgabe des Handys. Diese App liest dann damit. Piper ist nicht Teil dieser App.</string>
+
+    <string name="c_field_name">Name</string>
+    <string name="c_field_preset">Webadresse</string>
+    <string name="c_preset_own">Eigene Adresse</string>
+    <string name="c_type_openai">OpenAI-kompatibel</string>
+    <string name="c_type_eleven">ElevenLabs</string>
+    <string name="c_field_url">Basisadresse (https)</string>
+    <string name="c_url_https">Nur https ist erlaubt (einfaches http nur für localhost).</string>
+    <string name="c_url_invalid">Das ist keine Webadresse.</string>
+    <string name="c_field_key">API-Schlüssel</string>
+    <string name="c_field_key_saved">API-Schlüssel (gespeichert; zum Ersetzen tippen)</string>
+    <string name="c_key_needed">Liegt verschlüsselt im Android-Keystore dieses Handys, nie in einer Sicherung. Dieser Anbieter braucht ihn.</string>
+    <string name="c_key_optional">Liegt verschlüsselt im Android-Keystore dieses Handys, nie in einer Sicherung. Leer lassen bei einem Server ohne Schlüssel.</string>
+    <string name="c_key_delete">Gespeicherten Schlüssel löschen</string>
+    <string name="c_field_model">Modell</string>
+    <string name="c_load_models">Liste der Modelle laden</string>
+    <string name="c_field_voice">Stimme (zum Beispiel alloy)</string>
+    <string name="c_field_voice_id">Stimme (ID)</string>
+    <string name="c_load_voices">Liste der Stimmen laden</string>
+    <string name="c_loading">Lädt…</string>
+</resources>

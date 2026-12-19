@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- : several ways to a server, context fill of a session -->
+    <string name="routes_label">Further ways (optional, one per line)</string>
+    <string name="routes_hint">Address or address:port, e.g. a LAN, a Tailscale or a public address. Tried after the two above, in this order; the last one that worked is tried first.</string>
+    <string name="routes_bad">One line is no address (host or host:port, port 1 to 65535).</string>
+    <string name="route_active">Way in use: %1$s</string>
+    <string name="hostkey_route_title">Host key differs between ways</string>
+    <string name="hostkey_route_text">%1$s offers another host key than the other ways to this server. One server has one key on every way, so this may be another machine or someone in between. The app does not connect. Check the address, or take the way out of the server entry.</string>
+    <string name="context_label">Context %1$d %%</string>
+    <string name="context_label_est">Context %1$d %% (estimated)</string>
+    <string name="context_title">Context of this session</string>
+    <string name="context_text">%1$d %% of the context window is used.</string>
+    <string name="context_text_est">About %1$d %% of the context window is used (worked out from the transcript, not reported by Claude Code).</string>
+    <string name="context_hint_warn">It is getting full. /compact sums up the conversation and frees space.</string>
+    <string name="context_hint_full">Almost full. Claude Code will compact by itself soon; /compact now lets you do it at a good moment.</string>
+    <string name="context_compact">Send /compact</string>
+</resources>

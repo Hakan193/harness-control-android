@@ -1,0 +1,29 @@
+
+ WARNING: Loading development channels
+
+ ❯ 1. I am using this for local development
+   2. Exit
+
+ Enter to confirm · Esc to cancel
+
+● Channel loaded. What would you like to do next?
+
+  Lots of output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+  More output here.
+╭──────────────────────────────────────────────────────────────────────────╮
+│ >                                                                        │
+╰──────────────────────────────────────────────────────────────────────────╯
+  ? for shortcuts

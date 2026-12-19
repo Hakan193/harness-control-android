@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_disconnected_since">getrennt, letzter Stand %1$s</string>
+    <string name="status_unchecked">Stand ungeprüft</string>
+    <string name="status_unchecked_since">ungeprüft, letzter Stand %1$s</string>
+    <string name="status_ended_at">Sitzung beendet, %1$s</string>
+    <string name="chat_ended_at">Sitzung beendet um %1$s</string>
+</resources>

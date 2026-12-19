@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5: Teilen und Weiterleiten: Auswahl der Chats, Prüfen vor dem Senden, Ergebnis je Chat -->
+    <string name="sf_pick_title">Senden an…</string>
+    <string name="sf_next">Weiter</string>
+    <string name="sf_next_n">Weiter \u00b7 %1$d</string>
+    <string name="sf_ended_reason">Sitzung beendet, nimmt nichts mehr an</string>
+    <string name="sf_to_app">In andere App teilen</string>
+    <string name="sf_confirm_title">Vor dem Senden prüfen</string>
+    <string name="sf_confirm_to">An: %1$s</string>
+    <string name="sf_confirm_text">Text, geht als Nachricht an jeden Chat</string>
+    <string name="sf_confirm_pictures_done">Die Bilder wurden in der Vorschau geprüft.</string>
+    <plurals name="sf_pictures">
+        <item quantity="one">%1$d Bild</item>
+        <item quantity="other">%1$d Bilder</item>
+    </plurals>
+    <string name="sf_result_sending">Wird gesendet…</string>
+    <string name="sf_result_done">Gesendet</string>
+    <string name="sf_result_partial">Nicht alles ist angekommen</string>
+    <string name="sf_state_waiting">Wartet</string>
+    <string name="sf_state_sending">Wird gesendet…</string>
+    <string name="sf_state_done">Gesendet</string>
+    <string name="sf_state_failed">Nicht gesendet: %1$s</string>
+    <string name="sf_state_unsure">Vielleicht schon angekommen: die Antwort kam nicht</string>
+    <string name="sf_arrived">Ist angekommen</string>
+    <string name="sf_send_again">Nochmal senden</string>
+    <string name="sf_retry_failed">Fehlende nochmal senden</string>
+    <string name="sf_done">Fertig</string>
+    <string name="sf_offline">Keine Verbindung zu diesem Chat. Bilder und Dateien können nicht warten; versuche es nochmal, wenn sie wieder da ist.</string>
+    <string name="sf_gone">Diesen Chat gibt es nicht mehr.</string>
+    <string name="sf_picture_needs_preview">Ein Bild geht nur über die Vorschau hinaus. Wähle es als Bild aus.</string>
+    <string name="sf_too_many">Mehr als %1$d Bilder passen nicht in eine Nachricht; %2$d blieben draußen.</string>
+</resources>

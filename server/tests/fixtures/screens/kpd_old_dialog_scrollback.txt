@@ -1,0 +1,14 @@
+Do you want to proceed?
+❯ 1. Yes
+  2. No
+
+● Done. The three steps are:
+
+  1. Read the config
+  2. Validate the port
+  3. Start the listener
+
+╭──────────────────────────────────────────────────────────────────────────╮
+│ >                                                                        │
+╰──────────────────────────────────────────────────────────────────────────╯
+  ? for shortcuts

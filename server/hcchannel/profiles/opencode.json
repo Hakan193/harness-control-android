@@ -1,0 +1,18 @@
+{
+  "cards": false,
+  "_cards_comment": "No cards until real recorded screens exist for this tool: tests/fixtures, then set cards to true in ~/.config/harness-control/profiles/opencode.json",
+  "name": "opencode",
+  "_comment": "opencode. No hook interface found in the documentation read on 15.12.2026, no recorded screens: abort key unverified, text goes in only when the screen shows an idle prompt (profile idle), so without one the terminal view is the way.",
+  "pointer": "❯›>●",
+  "abort_keys": ["Escape"],
+  "submit_key": "Enter",
+  "max_trailing_lines": 6,
+  "max_gap": 2,
+  "kinds": [
+    {"kind": "permission", "match": ["(?i)do you want to", "(?i)allow (once|execution)", "(?i)\\bapprove\\b"]},
+    {"kind": "limit", "match": ["(?i)\\blimit\\b.*\\breset", "(?i)rate limit"]}
+  ],
+  "roles": {"allow": "^(Yes|Allow|Ja)\\b", "deny": "^(No|Nein|Deny)\\b"},
+  "yesno_keys": "ynasdqj",
+  "yesno": "\\([YyJj]\\)\\w*/\\([Nn]\\)\\w*"
+}

@@ -1,0 +1,7 @@
+● Which one do you prefer?
+
+╭──────────────────────────────────────────────────────────────────────────╮
+│ > 1. the first                                                           │
+╰──────────────────────────────────────────────────────────────────────────╯
+  2. the second (pasted below the box by a wide terminal)
+  ? for shortcuts

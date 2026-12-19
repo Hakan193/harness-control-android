@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_n_channel_ask">Approvals and choices</string>
+    <string name="fs_n_channel_reply">Replies</string>
+    <string name="fs_n_channel_done">Done</string>
+    <string name="fs_n_reply_action">Reply</string>
+    <string name="fs_n_reply_hint">Write a reply</string>
+    <string name="fs_n_reply_secret">Not sent: this looks like a key or a password. Open the chat, there you can put it in the vault.</string>
+    <string name="fs_n_reply_danger">Not sent: this is a dangerous command. Open the chat, the app asks you there.</string>
+    <string name="fs_n_reply_guard">Not sent: %1$s</string>
+    <string name="fs_n_reply_failed">Not sent: no connection, or the session is busy. Open the chat.</string>
+    <string name="fs_n_reply_empty">Nothing sent: the reply was empty.</string>
+    <string name="fs_n_set_title">Notifications</string>
+    <string name="fs_n_set_quiet">Quiet hours</string>
+    <string name="fs_n_set_quiet_hint">No notifications in this time. The chat list still counts what is new.</string>
+    <string name="fs_n_set_from">from %1$s</string>
+    <string name="fs_n_set_to">until %1$s</string>
+    <string name="fs_n_mute">Mute notifications</string>
+    <string name="fs_n_unmute">Unmute notifications</string>
+    <string name="fs_n_muted_mark">Muted</string>
+    <string name="fs_n_set_content">Show the content in the notification</string>
+    <string name="fs_n_set_content_hint">On from the factory. The lock screen only says how many messages came from which chat; the text appears after unlocking, and a secret that is recognised is replaced by dots.</string>
+    <string name="fs_n_you">You</string>
+    <string name="fs_n_summary_join">%1$s from %2$s</string>
+    <plurals name="fs_n_messages_from">
+        <item quantity="one">%1$d message from %2$s</item>
+        <item quantity="other">%1$d messages from %2$s</item>
+    </plurals>
+    <plurals name="fs_n_n_messages">
+        <item quantity="one">%1$d message</item>
+        <item quantity="other">%1$d messages</item>
+    </plurals>
+    <plurals name="fs_n_n_chats">
+        <item quantity="one">%1$d chat</item>
+        <item quantity="other">%1$d chats</item>
+    </plurals>
+</resources>

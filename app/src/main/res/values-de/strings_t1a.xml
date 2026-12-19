@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="t1a_worktree">Eigene Arbeitskopie</string>
+    <string name="t1a_worktree_hint">Die Sitzung bekommt neben dem Repository einen eigenen Ordner und Zweig (git worktree). Enthalten ist nur, was eingecheckt ist. Ab Werk aus.</string>
+    <string name="t1a_wt_norepo">Der Ordner liegt in keinem Git-Repository, also gibt es keine Arbeitskopie. Schalter \"Eigene Arbeitskopie\" ausschalten oder anderen Ordner wählen.</string>
+    <string name="t1a_wt_exists">Eine Arbeitskopie mit diesem Namen gibt es schon. Anderen Sitzungsnamen wählen.</string>
+    <string name="t1a_wt_branch">Einen Zweig hc/… mit diesem Namen gibt es schon. Anderen Sitzungsnamen wählen.</string>
+    <string name="t1a_wt_failed">Die Arbeitskopie konnte nicht angelegt werden.</string>
+    <string name="t1a_wt_nofolder">Den Ordner gibt es auf dem Server nicht.</string>
+    <string name="t1a_push">Pushen…</string>
+    <string name="t1a_pr">Pull Request…</string>
+    <string name="t1a_push_title">Zweig pushen?</string>
+    <string name="t1a_pr_title">Pull Request öffnen?</string>
+    <string name="t1a_what_push">Schickt den Zweig %1$s an %2$s (%3$s). Sonst wird nichts gesendet, nichts erzwungen.</string>
+    <string name="t1a_what_pr">Schickt den Zweig %1$s an %2$s (%3$s), falls er dort noch nicht liegt, und öffnet mit gh einen Pull Request.</string>
+    <string name="t1a_target">Ziel: %1$s</string>
+    <string name="t1a_target_default">Ziel: der Standardzweig des Repositorys</string>
+    <string name="t1a_commits">Commits (%1$d)</string>
+    <string name="t1a_no_commits">Keine Commits zum Senden.</string>
+    <string name="t1a_more">Nur die neuesten werden gezeigt.</string>
+    <string name="t1a_pr_name">Titel</string>
+    <string name="t1a_hooks">Hooks des Repositorys ausführen (pre-push)</string>
+    <string name="t1a_do_push">Pushen</string>
+    <string name="t1a_do_pr">Pushen und öffnen</string>
+    <string name="t1a_gh_missing">gh (GitHub CLI) ist auf dem Server nicht installiert. Dort installieren und \"gh auth login\" ausführen, um Pull Requests von hier zu öffnen.</string>
+    <string name="t1a_gh_nologin">gh ist auf dem Server nicht angemeldet. Dort \"gh auth login\" ausführen.</string>
+    <string name="t1a_no_remote">Dieser Zweig hat kein Remote, oder der Kopf steht auf keinem Zweig: nichts zu senden.</string>
+    <string name="t1a_pushed">Gepusht.</string>
+    <string name="t1a_pr_opened">Pull Request geöffnet: %1$s</string>
+    <string name="t1a_open">Öffnen</string>
+    <string name="t1a_working">Arbeite…</string>
+    <string name="t1a_failed">Es hat nicht geklappt:</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tresor, Sperre, Geheimnis-Wächter (Paket D) -->
+    <string name="vault_title">Tresor</string>
+    <string name="help_vault">Der Tresor bewahrt Schlüssel und Zugangswerte auf, die du einem Server geben willst, ohne sie in den Chat zu tippen.\n\nAlles darin liegt verschlüsselt nur auf diesem Handy. Es steckt weder in der Sicherung noch in einer Cloud. Das Öffnen des Tresors und jede einzelne Herausgabe eines Wertes fragen nach deinem Fingerabdruck oder Gesicht (ein Handy ohne beides fragt nach der Bildschirmsperre).\n\n\"Auf Server übernehmen\" schreibt NAME=Wert in eine Datei wie .env auf dem Server, den du wählst. Der Wert geht über einen eigenen Kanal, nicht über das Terminal und nicht über den Chat. Der Chat bekommt nur eine Zeile: der Name ist jetzt in der Datei. Die Datei bekommt die Rechte 600, nur für den Besitzer; eine ältere Fassung bleibt daneben als .bak liegen.\n\nWichtig: Steht der Wert erst auf dem Server, kann ihn ein Assistent lesen, der dort Dateien lesen darf. Der Tresor hält ihn nur aus dem Chat, aus dem Auftrag und aus dem Verlauf heraus.\n\n\"Kopieren\" legt den Wert als vertraulich markiert in die Zwischenablage und löscht ihn nach 30 Sekunden.\n\nSperre: Der Tresor schließt nach der gewählten Zeit, sobald die App nicht mehr zu sehen ist. Deine Sitzungen laufen weiter. Auf Wunsch wird beim Sperren auch die ganze App verdeckt.\n\nVon der Tresor-Seite gibt es keine Bildschirmfotos, und sie erscheint nicht in der App-Übersicht.</string>
+    <string name="vault_intro">Schlüssel und Zugangswerte, die du einem Server geben willst, ohne sie in den Chat zu tippen. Sie liegen verschlüsselt auf diesem Handy; jede Herausgabe fragt nach deinem Fingerabdruck oder der Bildschirmsperre.</string>
+    <string name="vault_empty">Noch nichts im Tresor.</string>
+    <string name="vault_add">Wert ablegen</string>
+    <string name="vault_locked">Der Tresor ist gesperrt.</string>
+    <string name="vault_unlock">Entsperren</string>
+    <string name="vault_prompt_title">Tresor öffnen</string>
+    <string name="vault_no_unlock">Auf diesem Handy ist kein Fingerabdruck und kein Gesicht eingerichtet. Richte eines in den Handy-Einstellungen ein, um den Tresor zu nutzen, oder erlaube unten die Bildschirmsperre.</string>
+    <string name="vault_field_name">Name (wie in der .env-Datei)</string>
+    <string name="vault_field_note">Wofür? (freiwillig)</string>
+    <string name="vault_field_value">Wert</string>
+    <string name="vault_name_bad">Nur Buchstaben, Ziffern und _; nicht mit einer Ziffer beginnen.</string>
+    <string name="vault_value_bad">Eine Zeile, nicht leer, höchstens 8000 Zeichen.</string>
+    <string name="vault_cancelled">Abgebrochen. Es wurde nichts gespeichert oder geschrieben.</string>
+    <string name="vault_invalidated">Die Fingerabdrücke auf diesem Handy haben sich geändert, darum ist der Tresor-Schlüssel weg. Lösche die Einträge und lege sie neu an.</string>
+    <string name="vault_damaged">Dieser Eintrag lässt sich nicht mehr lesen. Lösche ihn und lege ihn neu an.</string>
+    <string name="vault_delete">Löschen</string>
+    <string name="vault_delete_ask">%1$s aus dem Tresor löschen?</string>
+    <string name="vault_delete_text">Dateien auf Servern, die den Wert schon haben, behalten ihn.</string>
+    <string name="vault_copy">30 Sekunden kopieren</string>
+    <string name="vault_copied">Kopiert. Die Zwischenablage wird nach 30 Sekunden geleert, oder wenn der Tresor sperrt.</string>
+    <string name="vault_to_server">Auf Server übernehmen</string>
+    <string name="vault_to_server_title">%1$s auf einen Server übernehmen</string>
+    <string name="vault_to_server_what">Der Wert kommt über einen eigenen Kanal in die Datei auf dem gewählten Server. Der Chat bekommt nur eine Zeile, nie den Wert. Die Datei bekommt die Rechte 600; eine ältere Fassung bleibt daneben als .bak liegen.</string>
+    <string name="vault_purpose">Zweck: %1$s</string>
+    <string name="vault_no_servers">Kein Server zum Schreiben vorhanden. Lege zuerst einen an.</string>
+    <string name="vault_field_file">Datei auf dem Server</string>
+    <string name="vault_write">Übernehmen</string>
+    <string name="vault_not_connected">%1$s ist nicht verbunden. Öffne zuerst den Chat dieses Servers und versuche es dann noch einmal.</string>
+    <string name="vault_written">%1$s ist jetzt in %2$s auf %3$s verfügbar.</string>
+    <string name="vault_written_backup">Die ältere Fassung liegt als %1$s daneben.</string>
+
+    <string name="env_fail_bad_name">Das ist kein gültiger Variablenname.</string>
+    <string name="env_fail_bad_value">Der Wert muss eine Zeile lang und darf nicht leer sein.</string>
+    <string name="env_fail_bad_path">Der Pfad ist ungültig. Nimm einen vollständigen Pfad oder beginne mit ~/ für den Home-Ordner.</string>
+    <string name="env_fail_not_env">Geschrieben werden nur Dateien mit dem Namen .env, .env.irgendwas oder irgendwas.env.</string>
+    <string name="env_fail_symlink">Die Datei oder ihr Ordner ist eine Verknüpfung. Gib stattdessen den echten Pfad an. Es wurde nichts geändert.</string>
+    <string name="env_fail_not_regular">Das ist keine gewöhnliche Datei. Es wurde nichts geändert.</string>
+    <string name="env_fail_no_dir">Der Ordner existiert nicht.</string>
+    <string name="env_fail_too_big">Die vorhandene Datei ist größer als 1 MB. Sie wurde nicht verändert.</string>
+    <string name="env_fail_not_text">Die vorhandene Datei ist kein reiner Text. Sie wurde nicht verändert.</string>
+    <string name="env_fail_server">Der Server hat das Schreiben nicht angenommen. Die alte Datei ist unberührt.</string>
+
+    <string name="lock_title">Sperre</string>
+    <string name="lock_after">Tresor schließen, wenn die App nicht mehr zu sehen war für</string>
+    <string name="lock_now">sofort</string>
+    <string name="lock_30s">30 Sekunden</string>
+    <string name="lock_2m">2 Minuten</string>
+    <string name="lock_5m">5 Minuten</string>
+    <string name="lock_15m">15 Minuten</string>
+    <string name="lock_never">nie</string>
+    <string name="lock_app">Beim Sperren auch die ganze App verdecken</string>
+    <string name="lock_app_hint">Sitzungen laufen weiter. Nur der Bildschirm bleibt verdeckt, bis du entsperrst.</string>
+    <string name="lock_credential">Bildschirmsperre (PIN oder Muster) statt Fingerabdruck erlauben</string>
+    <string name="lock_prompt_title">Harness Control entsperren</string>
+    <string name="lock_cover_title">Gesperrt</string>
+    <string name="lock_cover_text">Entsperre, um weiterzumachen. Deine Sitzungen laufen weiter.</string>
+    <string name="lock_cannot">Auf diesem Handy gibt es keine Möglichkeit zum Entsperren (Fingerabdruck, Gesicht oder Bildschirmsperre). Die Abdeckung bleibt, bis es eine gibt.</string>
+
+    <string name="guard_secret_title">Das sieht aus wie ein Geheimnis</string>
+    <string name="guard_secret_text">Ein Teil deines Textes sieht aus wie ein Schlüssel oder ein Passwort (%1$s). In den Tresor legen und nur den Namen senden?</string>
+    <string name="guard_name">Name im Tresor</string>
+    <string name="guard_secret_vault">In den Tresor legen, Namen senden</string>
+    <string name="guard_send_anyway">Trotzdem senden</string>
+    <string name="guard_danger_title">Gefährlicher Befehl</string>
+    <string name="guard_danger_delete_all">Das löscht einen ganzen Ordnerbaum, im schlimmsten Fall den ganzen Rechner.</string>
+    <string name="guard_danger_pipe">Das lädt ein Skript herunter und führt es sofort aus, ohne dass vorher jemand hineinsieht.</string>
+    <string name="guard_danger_disk">Das schreibt direkt auf einen Datenträger und kann zerstören, was darauf ist.</string>
+    <string name="guard_danger_fork">Das ist eine Fork-Bombe: Sie lässt den Rechner einfrieren.</string>
+    <string name="guard_danger_perm">Das ändert die Rechte des ganzen Systems und kann es kaputt machen.</string>
+    <string name="guard_danger_drop">Das löscht eine Datenbank oder eine Tabelle endgültig.</string>
+    <string name="guard_danger_ask">Wirklich senden?</string>
+</resources>

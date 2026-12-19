@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="field_bypass_auto">Bypass-Modus: Auto</string>
+    <string name="field_bypass_auto_hint">An: Der Startdialog einer neuen Sitzung beginnt mit Bypass an (der Agent fragt nicht nach Rechten). Aus (Manuell, ab Werk): Er beginnt mit Bypass aus. Im Dialog lässt es sich jedes Mal ändern.</string>
+    <string name="usage_no_statusline">Limit: diese Sitzung meldet es nicht (Statuszeile: hc-statusline)</string>
+    <string name="card_limit_title">Claude wartet im Terminal</string>
+    <string name="voice_pick_open">Vorlese-Stimme: wählen und anhören</string>
+    <string name="voice_pick_title">Vorlese-Stimme (%1$s)</string>
+    <string name="voice_pick_auto">Automatisch: die beste Stimme des Handys</string>
+    <string name="voice_pick_sample">Hallo, so klingt diese Stimme.</string>
+    <string name="voice_pick_play">Hörprobe</string>
+    <string name="voice_pick_network">über das Internet</string>
+    <string name="voice_pick_local">auf dem Handy</string>
+    <string name="voice_pick_quality">Qualität %1$d von 5</string>
+    <string name="voice_pick_none">Die Sprachausgabe des Handys hat keine nutzbare Stimme für diese Sprache. Stimmen installierst du in ihren Einstellungen.</string>
+    <string name="voice_pick_loading">Die Sprachausgabe startet …</string>
+    <string name="voice_pick_note">Ohne Wahl nimmt die App selbst die beste Stimme: die höchste Qualität der Vorlese-Sprache, Stimmen über das Internet nur, wenn das Handy online ist.</string>
+    <string name="usage_reset">neu %1$s</string>
+    <string name="chats_selected">%1$d ausgewählt</string>
+    <string name="chats_delete">Löschen</string>
+    <string name="chats_still_running">Läuft noch – erst beenden</string>
+    <string name="chats_remove_text">Nur der Eintrag und sein Verlauf auf diesem Handy werden entfernt. Die Sitzung auf dem Server bleibt unberührt, eine laufende Sitzung wird nie beendet.</string>
+    <string name="chats_removed_snack">Entfernt</string>
+    <plurals name="chats_remove_ask">
+        <item quantity="one">%1$d Chat aus der Liste entfernen?</item>
+        <item quantity="other">%1$d Chats aus der Liste entfernen?</item>
+    </plurals>
+    <plurals name="chats_remove_stay">
+        <item quantity="one">%1$d von %2$d läuft noch und bleibt.</item>
+        <item quantity="other">%1$d von %2$d laufen noch und bleiben.</item>
+    </plurals>
+</resources>

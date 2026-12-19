@@ -1,0 +1,10 @@
+● Autocompact now defaults to 400k tokens, and Code Mode asks "Turn on Code Mode?" once.
+  Your choices are:
+
+  1. Yes, turn on Code Mode
+  2. No, keep the standard tools
+
+╭──────────────────────────────────────────────────────────────────────────╮
+│ >                                                                        │
+╰──────────────────────────────────────────────────────────────────────────╯
+  ? for shortcuts

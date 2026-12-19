@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- window colour = the sand ground, so nothing flashes dark before the first frame -->
+    <style name="Theme.HarnessControl" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#EEE7D7</item>
+    </style>
+</resources>

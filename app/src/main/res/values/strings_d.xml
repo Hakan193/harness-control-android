@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vault, lock, secret guard (package D) -->
+    <string name="vault_title">Vault</string>
+    <string name="help_vault">The vault keeps keys and tokens that you want to give to a server without typing them into the chat.\n\nEverything in it is stored encrypted on this phone only. It is not in the backup and not in any cloud. Opening the vault and every single release of a value ask for your fingerprint or face (a phone without one asks for the screen lock).\n\n\"Write to a server\" puts NAME=value into a file such as .env on the server you pick. The value travels over its own channel, not through the terminal and not through the chat. The chat only gets one line: the name is now in the file. The file gets rights 600 for the owner only; an older version stays next to it as .bak.\n\nBe aware: once the value is on the server, an assistant that may read files there can read it too. The vault only keeps it out of the chat, the prompt and the transcript.\n\n\"Copy\" puts the value on the clipboard marked as sensitive and wipes it after 30 seconds.\n\nLock: the vault closes after the time you choose once the app is out of sight. Your sessions keep running. You can also cover the whole app while it is locked.\n\nThe vault page cannot be screenshotted and does not show in the app switcher.</string>
+    <string name="vault_intro">Keys and tokens you want to hand to a server without typing them into the chat. They are stored encrypted on this phone; each release asks for your fingerprint or the screen lock.</string>
+    <string name="vault_empty">Nothing in the vault yet.</string>
+    <string name="vault_add">Add a value</string>
+    <string name="vault_locked">The vault is locked.</string>
+    <string name="vault_unlock">Unlock</string>
+    <string name="vault_prompt_title">Open the vault</string>
+    <string name="vault_no_unlock">This phone has no fingerprint or face set up. Set one up in the phone settings to use the vault, or allow the screen lock below.</string>
+    <string name="vault_field_name">Name (as in the .env file)</string>
+    <string name="vault_field_note">What is it for? (optional)</string>
+    <string name="vault_field_value">Value</string>
+    <string name="vault_name_bad">Letters, digits and _ only; it must not start with a digit.</string>
+    <string name="vault_value_bad">One line, not empty, at most 8000 characters.</string>
+    <string name="vault_cancelled">Cancelled. Nothing was stored or written.</string>
+    <string name="vault_invalidated">The fingerprints on this phone changed, so the vault key is gone. Delete the entries and add them again.</string>
+    <string name="vault_damaged">This entry cannot be read any more. Delete it and add it again.</string>
+    <string name="vault_delete">Delete</string>
+    <string name="vault_delete_ask">Delete %1$s from the vault?</string>
+    <string name="vault_delete_text">Files on servers that already hold the value keep it.</string>
+    <string name="vault_copy">Copy for 30 seconds</string>
+    <string name="vault_copied">Copied. The clipboard is wiped after 30 seconds, or when the vault locks.</string>
+    <string name="vault_to_server">Write to a server</string>
+    <string name="vault_to_server_title">Write %1$s to a server</string>
+    <string name="vault_to_server_what">The value goes into the file on the server you pick, over its own channel. The chat only gets one line, never the value. The file gets rights 600; an older version stays next to it as .bak.</string>
+    <string name="vault_purpose">Purpose: %1$s</string>
+    <string name="vault_no_servers">No server to write to. Add one first.</string>
+    <string name="vault_field_file">File on the server</string>
+    <string name="vault_write">Write</string>
+    <string name="vault_not_connected">%1$s is not connected. Open its chat first, then try again.</string>
+    <string name="vault_written">%1$s is now available in %2$s on %3$s.</string>
+    <string name="vault_written_backup">The older version is kept as %1$s.</string>
+
+    <string name="env_fail_bad_name">That is not a valid variable name.</string>
+    <string name="env_fail_bad_value">The value must be one line and not empty.</string>
+    <string name="env_fail_bad_path">The path is not valid. Use a full path, or start with ~/ for the home folder.</string>
+    <string name="env_fail_not_env">Only files named .env, .env.something or something.env are written.</string>
+    <string name="env_fail_symlink">The file or its folder is a link. Give the real path instead. Nothing was changed.</string>
+    <string name="env_fail_not_regular">That is not an ordinary file. Nothing was changed.</string>
+    <string name="env_fail_no_dir">The folder does not exist.</string>
+    <string name="env_fail_too_big">The existing file is larger than 1 MB. It was not changed.</string>
+    <string name="env_fail_not_text">The existing file is not plain text. It was not changed.</string>
+    <string name="env_fail_server">The server did not accept the write. The old file is untouched.</string>
+
+    <string name="lock_title">Lock</string>
+    <string name="lock_after">Close the vault after the app was out of sight for</string>
+    <string name="lock_now">right away</string>
+    <string name="lock_30s">30 seconds</string>
+    <string name="lock_2m">2 minutes</string>
+    <string name="lock_5m">5 minutes</string>
+    <string name="lock_15m">15 minutes</string>
+    <string name="lock_never">never</string>
+    <string name="lock_app">Also cover the whole app while locked</string>
+    <string name="lock_app_hint">Sessions keep running. Only the screen stays covered until you unlock.</string>
+    <string name="lock_credential">Allow the screen lock (PIN or pattern) instead of the fingerprint</string>
+    <string name="lock_prompt_title">Unlock Harness Control</string>
+    <string name="lock_cover_title">Locked</string>
+    <string name="lock_cover_text">Unlock to go on. Your sessions keep running.</string>
+    <string name="lock_cannot">There is no way to unlock on this phone (fingerprint, face or screen lock). The cover stays until there is one.</string>
+
+    <string name="guard_secret_title">This looks like a secret</string>
+    <string name="guard_secret_text">Part of your text looks like a key or a password (%1$s). Put it in the vault and send only its name?</string>
+    <string name="guard_name">Name in the vault</string>
+    <string name="guard_secret_vault">Put in vault, send the name</string>
+    <string name="guard_send_anyway">Send anyway</string>
+    <string name="guard_danger_title">Dangerous command</string>
+    <string name="guard_danger_delete_all">This deletes a whole folder tree, in the worst case the whole machine.</string>
+    <string name="guard_danger_pipe">This downloads a script and runs it at once, without anyone reading it first.</string>
+    <string name="guard_danger_disk">This writes straight onto a disk and can destroy what is on it.</string>
+    <string name="guard_danger_fork">This is a fork bomb: it makes the machine freeze.</string>
+    <string name="guard_danger_perm">This changes the rights of the whole system and can break it.</string>
+    <string name="guard_danger_drop">This deletes a database or a table for good.</string>
+    <string name="guard_danger_ask">Really send it?</string>
+</resources>

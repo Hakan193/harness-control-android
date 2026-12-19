@@ -1,0 +1,19 @@
+{
+  "cards": false,
+  "_cards_comment": "No cards until real recorded screens exist for this tool: tests/fixtures, then set cards to true in ~/.config/harness-control/profiles/gemini.json",
+  "name": "gemini",
+  "hook_ready": true,
+  "screen_lock": "no_dialog",
+  "_comment": "Gemini CLI. Fixture is a synthetic re-creation, unverified against a real run.",
+  "pointer": "●❯>",
+  "abort_keys": ["Escape"],
+  "submit_key": "Enter",
+  "max_trailing_lines": 8,
+  "max_gap": 2,
+  "kinds": [
+    {"kind": "permission", "match": ["(?i)allow (execution|once)", "(?i)apply this change", "(?i)allow for this session"]}
+  ],
+  "roles": {"allow": "^(Yes|Allow|Ja)\\b", "deny": "^(No|Nein)\\b"},
+  "custom_option": "(?i)suggest changes",
+  "yesno": null
+}

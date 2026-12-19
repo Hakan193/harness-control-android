@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- package A: start dialog, chat button of the session list, taking over, limits -->
+    <string name="sd_title">Start session</string>
+    <string name="sd_title_restart">Start again with chat</string>
+    <string name="sd_agent">Agent</string>
+    <string name="sd_agent_generic">Other agent</string>
+    <string name="sd_command">Command of the agent</string>
+    <string name="sd_command_hint">The program and its parameters, e.g. opencode --model x. Blanks separate, quotes keep words together. Nothing here is run as a shell command.</string>
+    <string name="sd_name">Name of the session</string>
+    <string name="sd_bypass">Bypass mode</string>
+    <string name="sd_bypass_hint">The agent does not ask before it runs commands or changes files. Preselected for the owner; remembered per server and agent.</string>
+    <string name="sd_code_mode">Code Mode (Claude only)</string>
+    <string name="sd_code_mode_hint">Sets CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 at the start. Works only in new sessions: a session that was begun without Code Mode stays without it, also with Continue. The one-time question \"turn on Code Mode?\" is answered with Yes by the app.</string>
+    <string name="sd_code_mode_continue">Continue and Code Mode together: an old session that began without Code Mode keeps the normal tools.</string>
+    <string name="sd_continue">Continue (--continue)</string>
+    <string name="sd_continue_hint">Takes up the last conversation of the folder instead of starting a new one.</string>
+    <string name="sd_model">Model</string>
+    <string name="sd_effort">Thinking effort</string>
+    <string name="sd_extras">Extra fields</string>
+    <string name="sd_extras_hint">Each field is split into parameters (blanks, quotes) and quoted word by word. Text is never run as a second command; a field that is only ; &amp;&amp; | &gt; or &lt; is refused.</string>
+    <string name="sd_extra_field">Parameters</string>
+    <string name="sd_add">+ Add a field</string>
+    <string name="sd_up">Move up</string>
+    <string name="sd_down">Move down</string>
+    <string name="sd_delete">Delete field</string>
+    <string name="sd_pre">Pre-command (shell)</string>
+    <string name="sd_pre_hint">Run as SHELL TEXT on the server before the agent, e.g. source ~/.env. This is the only field that is not quoted. If it fails, the agent does not start.</string>
+    <string name="sd_start">Start</string>
+    <string name="sd_restart">Start again</string>
+    <string name="sd_starting">Starting…</string>
+    <string name="sessions_chat_open">Chat</string>
+    <string name="sessions_terminal">Terminal</string>
+    <string name="sessions_no_channel">This session has no chat channel. Chat opens only for a session that was started by the app.</string>
+    <string name="sessions_restart_chat">Start new with chat</string>
+    <string name="sessions_restart_title">Start with chat?</string>
+    <string name="sessions_restart_text">This session ends and starts again in the same folder, now with chat and --continue. What was typed in and not sent is lost.</string>
+    <string name="sessions_taken_over">Started again with chat.</string>
+    <string name="sessions_err_not_tmux">It does not run in tmux, so the app cannot end it. End it yourself, then start a new session with chat.</string>
+    <string name="usage_five_hour">5 h: %1$d %% used</string>
+    <string name="usage_week">Week: %1$d %% used</string>
+    <string name="usage_estimated">estimated</string>
+    <string name="usage_none">Limit: no data yet</string>
+    <string name="usage_unknown">Limit: no figures from this agent</string>
+</resources>

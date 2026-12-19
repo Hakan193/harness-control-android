@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_n_channel_ask">Freigaben und Auswahl</string>
+    <string name="fs_n_channel_reply">Antworten</string>
+    <string name="fs_n_channel_done">Fertig</string>
+    <string name="fs_n_reply_action">Antworten</string>
+    <string name="fs_n_reply_hint">Antwort schreiben</string>
+    <string name="fs_n_reply_secret">Nicht gesendet: Das sieht nach einem Schlüssel oder Kennwort aus. Öffne den Chat, dort kannst du es in den Tresor legen.</string>
+    <string name="fs_n_reply_danger">Nicht gesendet: Das ist ein gefährlicher Befehl. Öffne den Chat, dort fragt dich die App.</string>
+    <string name="fs_n_reply_guard">Nicht gesendet: %1$s</string>
+    <string name="fs_n_reply_failed">Nicht gesendet: keine Verbindung oder die Sitzung ist beschäftigt. Öffne den Chat.</string>
+    <string name="fs_n_reply_empty">Nichts gesendet: Die Antwort war leer.</string>
+    <string name="fs_n_set_title">Meldungen</string>
+    <string name="fs_n_set_quiet">Ruhezeiten</string>
+    <string name="fs_n_set_quiet_hint">In dieser Zeit kommen keine Meldungen. Die Chatliste zählt trotzdem, was neu ist.</string>
+    <string name="fs_n_set_from">von %1$s</string>
+    <string name="fs_n_set_to">bis %1$s</string>
+    <string name="fs_n_mute">Meldungen stumm schalten</string>
+    <string name="fs_n_unmute">Stummschaltung aufheben</string>
+    <string name="fs_n_muted_mark">Stumm</string>
+    <string name="fs_n_set_content">Inhalt in der Benachrichtigung zeigen</string>
+    <string name="fs_n_set_content_hint">Ab Werk an. Der Sperrbildschirm sagt nur, wie viele Nachrichten von welchem Chat kamen; der Text erscheint nach dem Entsperren, und ein erkanntes Geheimnis wird durch Punkte ersetzt.</string>
+    <string name="fs_n_you">Du</string>
+    <string name="fs_n_summary_join">%1$s aus %2$s</string>
+    <plurals name="fs_n_messages_from">
+        <item quantity="one">%1$d Nachricht von %2$s</item>
+        <item quantity="other">%1$d Nachrichten von %2$s</item>
+    </plurals>
+    <plurals name="fs_n_n_messages">
+        <item quantity="one">%1$d Nachricht</item>
+        <item quantity="other">%1$d Nachrichten</item>
+    </plurals>
+    <plurals name="fs_n_n_chats">
+        <item quantity="one">%1$d Chat</item>
+        <item quantity="other">%1$d Chats</item>
+    </plurals>
+</resources>

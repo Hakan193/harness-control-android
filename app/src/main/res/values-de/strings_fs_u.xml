@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fs_u_menu">Unteragenten</string>
+    <string name="fs_u_menu_n">Unteragenten (%1$d)</string>
+    <string name="fs_u_title">Unteragenten</string>
+    <string name="fs_u_hint">Nur lesend. Aktualisiert sich alle paar Sekunden, solange das offen ist; auf dem Handy wird nichts gespeichert.</string>
+    <string name="fs_u_loading">Lädt …</string>
+    <string name="fs_u_none">In dieser Sitzung gibt es noch keine Unteragenten.</string>
+    <string name="fs_u_nodata">Keine Daten: Diese Sitzung meldet nicht, wo ihr Verlauf liegt. Dazu braucht sie die Statuszeile hc-statusline.</string>
+    <string name="fs_u_unreadable">Der Server ließ sich gerade nicht lesen. Neuer Versuch folgt.</string>
+    <string name="fs_u_running">läuft</string>
+    <string name="fs_u_done">fertig</string>
+    <string name="fs_u_aborted">abgebrochen</string>
+    <string name="fs_u_started">Gestartet %1$s</string>
+    <string name="fs_u_duration">Dauer %1$s</string>
+    <string name="fs_u_model">Modell: %1$s</string>
+    <string name="fs_u_steps">Letzte Schritte (neueste zuerst)</string>
+    <string name="fs_u_no_steps">Noch keine Schritte gesehen.</string>
+    <string name="fs_u_report">Schlussbericht</string>
+    <string name="fs_u_no_report">Im letzten Teil des Verlaufs steht kein Schlussbericht.</string>
+    <string name="fs_u_masked">Gefundene Geheimnisse werden als *** gezeigt.</string>
+</resources>

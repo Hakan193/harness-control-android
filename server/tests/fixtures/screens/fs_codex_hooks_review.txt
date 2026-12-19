@@ -1,0 +1,8 @@
+>_ OpenAI Codex (v0.154.0)
+
+  2 hooks need review before they can run.
+  Use /hooks to review and trust them.
+
+▌ Ask Codex to do anything
+
+  ⏎ send   ⌃J newline   ⌃T transcript   ⌃C quit

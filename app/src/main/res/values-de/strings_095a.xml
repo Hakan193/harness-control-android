@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5: Bildvorschau vor dem Senden, ein Text je Bild, Betrachter mit Text, Sprechblase -->
+    <string name="pp_caption_hint">Beschriftung hinzufügen…</string>
+    <string name="pp_caption_count">%1$d / %2$d</string>
+    <string name="pp_edit">Bearbeiten</string>
+    <string name="pp_remove">Dieses Bild entfernen</string>
+    <string name="pp_add">Bild hinzufügen</string>
+    <string name="pp_discard">Bilder verwerfen</string>
+    <string name="pp_send">Senden</string>
+    <string name="pp_send_n">%1$d Bilder senden</string>
+    <string name="pp_thumb">Bild %1$d von %2$d, anzeigen</string>
+    <string name="pp_back_unsent">Nicht alle Bilder wurden gesendet. Sie stehen wieder in der Vorschau.</string>
+    <string name="pp_tool_group">Werkzeuge</string>
+    <string name="pp_caption_more">Mehr anzeigen</string>
+    <string name="pp_caption_less">Weniger anzeigen</string>
+    <string name="pp_color_red">Rot</string>
+    <string name="pp_color_yellow">Gelb</string>
+    <string name="pp_color_blue">Blau</string>
+    <string name="pp_color_white">Weiß</string>
+    <string name="pp_next_picture">Nächstes Bild</string>
+    <string name="pp_previous_picture">Vorheriges Bild</string>
+</resources>

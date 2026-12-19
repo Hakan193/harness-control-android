@@ -1,0 +1,13 @@
+ ☐ Library
+
+ Which library should we use?
+
+ ❯ 1. Requests
+      Simple and popular
+   2. httpx
+      Async support
+   3. Type something.
+ ────────────────────────────
+   4. Chat about this
+
+ Enter to select · ↑/↓ to navigate · Esc to cancel

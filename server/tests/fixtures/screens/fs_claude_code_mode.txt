@@ -1,0 +1,9 @@
+
+ Turn on Code Mode?
+
+ Code Mode replaces the standard tools with a code-execution tool. Claude Code restarts to turn it on.
+
+ ❯ 1. Yes, turn on Code Mode
+   2. No, keep the standard tools
+
+ Enter to confirm · Esc to cancel

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feinschliff block T: two panes on wide windows, quick settings tile -->
+    <string name="fs_t_pick_chat">Choose a chat</string>
+    <string name="fs_t_tile_last">Last chat</string>
+    <string name="fs_t_tile_list">Chats</string>
+</resources>

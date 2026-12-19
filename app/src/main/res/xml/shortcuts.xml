@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- : the three static shortcuts of the launcher icon (long press); MainActivity reads the extra hc_shortcut -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_chat"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/fs_s_sc_new_short"
+        android:shortcutLongLabel="@string/fs_s_sc_new_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="io.harnesscontrol.app"
+            android:targetClass="io.harnesscontrol.app.MainActivity">
+            <extra android:name="hc_shortcut" android:value="new_chat" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="last_chat"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/fs_s_sc_last_short"
+        android:shortcutLongLabel="@string/fs_s_sc_last_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="io.harnesscontrol.app"
+            android:targetClass="io.harnesscontrol.app.MainActivity">
+            <extra android:name="hc_shortcut" android:value="last_chat" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="terminal"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/fs_s_sc_term_short"
+        android:shortcutLongLabel="@string/fs_s_sc_term_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="io.harnesscontrol.app"
+            android:targetClass="io.harnesscontrol.app.MainActivity">
+            <extra android:name="hc_shortcut" android:value="terminal" />
+        </intent>
+    </shortcut>
+    <!-- 0.9.2 C (W4): the chats are share targets of the system share sheet (Direct Share): the conversation shortcuts of ConversationLinks carry this category -->
+    <share-target android:targetClass="io.harnesscontrol.app.ui.ShareActivity">
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="image/*" />
+        <data android:mimeType="application/pdf" />
+        <category android:name="io.harnesscontrol.app.category.SHARE_CHAT" />
+    </share-target>
+</shortcuts>

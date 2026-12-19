@@ -1,0 +1,8 @@
+> I found two options. Please answer:
+
+  Do you want to proceed?
+
+  1. Yes
+❯ 2. No
+
+> rm -rf build   (unsent draft)

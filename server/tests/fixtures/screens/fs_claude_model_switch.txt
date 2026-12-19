@@ -1,0 +1,11 @@
+
+ Switch model?
+
+ You are in the middle of a conversation. Switching models means the next
+ answer reads the whole conversation again and uses more of your limit.
+
+ ❯ Yes, switch to Sonnet 5.5
+   No, go back
+
+ enter to confirm · esc to go back
+

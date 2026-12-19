@@ -1,0 +1,8 @@
+ Select model
+ Switch between Claude models. Applies to this session and future Claude Code sessions.
+
+ ❯ 1. Default (recommended) ✔  Most capable model for complex work
+   2. Sonnet                   Best for everyday tasks
+   3. Haiku                    Fastest for quick answers
+
+ Enter to confirm · Esc to exit

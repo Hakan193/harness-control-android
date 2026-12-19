@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nf_notif_off">Notifications are off: approvals and replies will not alert you while the app is in the background.</string>
+    <string name="nf_notif_settings">Settings</string>
+    <string name="nf_notif_help">Opens the notification settings of this app, where you can switch notifications on.</string>
+</resources>

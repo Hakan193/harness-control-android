@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nf_notif_off">Meldungen sind aus: Freigaben und Antworten melden sich nicht, wenn die App im Hintergrund ist.</string>
+    <string name="nf_notif_settings">Einstellungen</string>
+    <string name="nf_notif_help">Öffnet die Meldungs-Einstellungen dieser App, dort lassen sich die Meldungen einschalten.</string>
+</resources>

@@ -1,0 +1,7 @@
+ Which checks should run?
+
+ ❯ 1. [ ] lint
+   2. [x] unit tests
+   3. [ ] integration tests
+
+ Space to toggle · Enter to confirm

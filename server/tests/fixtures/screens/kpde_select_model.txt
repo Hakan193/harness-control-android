@@ -1,0 +1,9 @@
+Select model
+  Default
+  Sonnet
+  Haiku
+Enter to confirm · Esc to exit
+╭────────────────────╮
+│ >                  │
+╰────────────────────╯
+  ? for shortcuts

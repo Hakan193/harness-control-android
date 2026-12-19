@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="editor_cancel">Abbrechen</string>
+    <string name="editor_undo">Zurück</string>
+    <string name="editor_send">Fertig</string>
+    <string name="editor_loading">Bild wird geladen…</string>
+    <string name="editor_failed">Dieses Bild lässt sich nicht öffnen.</string>
+    <string name="editor_save_failed">Das Bild konnte nicht vorbereitet werden. Bitte noch einmal versuchen.</string>
+    <string name="editor_crop">Zuschneiden</string>
+    <string name="editor_arrow">Pfeil</string>
+    <string name="editor_frame">Rahmen</string>
+    <string name="editor_free">Zeichnen</string>
+    <string name="editor_redact">Schwärzen</string>
+    <string name="editor_redact_hint">Schwärzen ersetzt die Bildpunkte endgültig. Standort und Kameradaten werden beim Senden immer entfernt.</string>
+</resources>

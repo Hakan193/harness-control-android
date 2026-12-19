@@ -1,0 +1,9 @@
+Sdefault
+P@@HC@@default@@HC@@assistant@@HC@@1789111648@@HC@@0@@HC@@651128@@HC@@/home/dev/projects/assistant@@HC@@tmux
+Shc
+P@@HC@@hc@@HC@@hc-assistant@@HC@@1797528650@@HC@@1@@HC@@2462726@@HC@@/home/dev/projects/assistant@@HC@@bash
+X2462725 1 910 tmux -L hc new-session -d -s hc-assistant -c /home/dev/projects/assistant -e HC_SESSION=assistant -e HC_TOOL=claude -- sh -c . "$1" && rm -f "$1" && shift && export HC_SECRET && exec "$@" hc-start /home/dev/.config/harness-control/run/start-d59k2a4z /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-load-development-channels server:harne
+X2462726 2462725 910 bash /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-load-development-channels server:harness-control --resume 00000000-0000-0000-0000-000000000000
+X2462750 2462726 910 bash /home/dev/.claude/resume.sh --channels plugin:telegram@claude-plugins-official --dangerously-load-development-channels server:harness-control --resume 00000000-0000-0000-0000-000000000000
+X2462751 2462726 910 /usr/bin/claude --channels plugin:telegram@claude-plugins-official --dangerously-load-development-channels server:harness-control --resume 00000000-0000-0000-0000-000000000000
+E

@@ -1,0 +1,354 @@
+{
+  "_source": "Claude screens are re-created from memory/docs (NOT recorded). Codex/Gemini/aider/multi are synthetic. Re-record against a throw-away session before trusting a profile.",
+  "cases": [
+    {
+      "file": "claude_permission_bash",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to proceed?",
+      "labels": [
+        "Yes",
+        "Yes, and don't ask again for rm commands in /home/dev/app",
+        "No, and tell Claude what to do differently (esc)"
+      ],
+      "pointer": 0,
+      "multi": false,
+      "roles": [
+        "allow",
+        "allow",
+        "deny"
+      ],
+      "custom_option": "3",
+      "context_has": "rm -rf /tmp/build-cache"
+    },
+    {
+      "file": "claude_permission_edit",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to make this edit to server.py?",
+      "labels": [
+        "Yes",
+        "Yes, allow all edits during this session (shift+tab)",
+        "No, and tell Claude what to do differently (esc)"
+      ],
+      "pointer": 1,
+      "multi": false
+    },
+    {
+      "file": "claude_limit",
+      "profile": "claude",
+      "kind": "limit",
+      "title": "What do you want to do?",
+      "labels": [
+        "Stop and wait for limit to reset",
+        "Add funds to continue with extra usage",
+        "Upgrade your plan"
+      ],
+      "pointer": 0,
+      "multi": false,
+      "context_has": "You've hit your limit"
+    },
+    {
+      "file": "claude_limit_auto",
+      "profile": "claude",
+      "kind": "limit",
+      "title": "What do you want to do?",
+      "labels": [
+        "Wait and continue automatically when the limit resets",
+        "Stop"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "claude_model",
+      "profile": "claude",
+      "kind": "model",
+      "labels_prefix": [
+        "Default (recommended)",
+        "Sonnet",
+        "Haiku"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "claude_plan_exit",
+      "profile": "claude",
+      "kind": "plan",
+      "title": "Would you like to proceed?",
+      "labels": [
+        "Yes, and auto-accept edits",
+        "Yes, and manually approve edits",
+        "No, keep planning"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "multi_synthetic",
+      "profile": "claude",
+      "kind": "choice",
+      "title": "Which checks should run?",
+      "labels": [
+        "lint",
+        "unit tests",
+        "integration tests"
+      ],
+      "pointer": 0,
+      "multi": true,
+      "checked": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "file": "codex_approval",
+      "profile": "codex",
+      "kind": "permission",
+      "title": "Would you like to run the following command?",
+      "labels": [
+        "Yes, proceed (y)",
+        "Yes, and don't ask again for this command (a)",
+        "No, and tell Codex what to do differently (esc)"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "gemini_tool",
+      "profile": "gemini",
+      "kind": "permission",
+      "title": "Allow execution of: 'npm'?",
+      "labels": [
+        "Allow once",
+        "Allow for this session",
+        "No, suggest changes (esc)"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "aider_yesno",
+      "profile": "aider",
+      "kind": "permission",
+      "mode": "yesno",
+      "labels": [
+        "Yes",
+        "No",
+        "All",
+        "Skip",
+        "Don't"
+      ],
+      "pointer": -1,
+      "multi": false
+    },
+    {
+      "file": "fx_old_edit",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to make this edit to server.py?",
+      "labels": [
+        "Yes",
+        "Yes, allow all edits during this session (shift+tab)",
+        "No, and tell Claude what to do differently (esc)"
+      ],
+      "pointer": 1,
+      "multi": false
+    },
+    {
+      "file": "fx_bare_perm_nofooter",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to proceed?",
+      "labels": [
+        "Yes",
+        "Yes, and don't ask again for rm commands in /home/dev/app",
+        "No, and tell Claude what to do differently (esc)"
+      ],
+      "pointer": 0,
+      "multi": false,
+      "context_has": "rm -rf /tmp/build-cache"
+    },
+    {
+      "file": "fx_bare_perm_footer",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to proceed?",
+      "labels": [
+        "Yes",
+        "Yes, and don't ask again for rm commands in /home/dev/app",
+        "No, and tell Claude what to do differently (esc)"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "fx_boxed_status",
+      "profile": "claude",
+      "kind": "permission",
+      "title": "Do you want to proceed?",
+      "labels": [
+        "Yes",
+        "No"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "fx_plan_hint",
+      "profile": "claude",
+      "kind": "plan",
+      "title": "Would you like to proceed?",
+      "labels": [
+        "Yes, auto-accept edits",
+        "Yes, manually approve edits",
+        "No, keep planning"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "fx_model_effort",
+      "profile": "claude",
+      "kind": "model",
+      "labels_prefix": [
+        "Default (recommended)",
+        "Sonnet",
+        "Haiku"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "fx_ask_question",
+      "profile": "claude",
+      "kind": "choice",
+      "title": "Which library should we use?",
+      "labels": [
+        "Requests",
+        "httpx",
+        "Type something.",
+        "Chat about this"
+      ],
+      "pointer": 0,
+      "multi": false
+    },
+    {
+      "file": "claude_login",
+      "profile": "claude",
+      "kind": "login",
+      "title": "Select login method:",
+      "labels": [
+        "Claude account with subscription · Pro, Max, Team, or Enterprise",
+        "Anthropic Console account · API usage billing",
+        "3rd-party platform · Amazon Bedrock, Microsoft Foundry, or Vertex AI"
+      ],
+      "pointer": 0,
+      "multi": false
+    }
+  ],
+  "negative": [
+    {
+      "file": "claude_idle_prompt",
+      "profile": "claude"
+    },
+    {
+      "file": "claude_prompt_with_numbers",
+      "profile": "claude"
+    },
+    {
+      "file": "claude_stale_menu",
+      "profile": "claude"
+    },
+    {
+      "file": "plain_output",
+      "profile": "claude"
+    },
+    {
+      "file": "aider_after",
+      "profile": "aider"
+    },
+    {
+      "file": "numbers_skip",
+      "profile": "claude"
+    },
+    {
+      "file": "fake_menu_idle",
+      "profile": "claude"
+    },
+    {
+      "file": "fake_multi_idle",
+      "profile": "claude"
+    },
+    {
+      "file": "fake_menu_idle",
+      "profile": "default"
+    },
+    {
+      "file": "fake_yesno_idle",
+      "profile": "aider"
+    },
+    {
+      "file": "fake_yesno_idle",
+      "profile": "default"
+    },
+    {
+      "file": "fake_yesno_letters",
+      "profile": "default"
+    },
+    {
+      "file": "fake_yesno_scrolled",
+      "profile": "aider"
+    },
+    {
+      "file": "fake_multi_idle",
+      "profile": "default"
+    },
+    {
+      "file": "plain_output",
+      "profile": "default"
+    },
+    {
+      "file": "claude_stale_menu",
+      "profile": "default"
+    },
+    {
+      "file": "claude_prompt_with_numbers",
+      "profile": "default"
+    },
+    {
+      "file": "numbers_skip",
+      "profile": "default"
+    },
+    {
+      "file": "fake_menu_idle_nohint",
+      "profile": "default"
+    },
+    {
+      "file": "fake_menu_idle_nohint",
+      "profile": "claude"
+    },
+    {
+      "file": "fake_yesno_noend",
+      "profile": "default"
+    },
+    {
+      "file": "fx_codex_fake",
+      "profile": "codex"
+    },
+    {
+      "file": "fx_codex_fake_draft",
+      "profile": "codex"
+    },
+    {
+      "file": "fx_gemini_fake_box",
+      "profile": "gemini"
+    },
+    {
+      "file": "fx_default_fake_draft",
+      "profile": "default"
+    }
+  ]
+}

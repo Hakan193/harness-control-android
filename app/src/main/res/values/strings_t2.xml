@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- : earlier conversations (start dialog) -->
+    <string name="t2_resume_title">Earlier conversations</string>
+    <string name="t2_resume_loading">Looking for earlier conversations…</string>
+    <string name="t2_resume_none">No earlier conversations of this folder found.</string>
+    <string name="t2_resume_hint">Tap one to continue exactly that conversation (instead of Continue). Tap it again to take it back.</string>
+    <string name="t2_resume_meta">%1$s · %2$d entries · %3$d KB</string>
+    <string name="t2_resume_no_text">(no text found)</string>
+    <!-- : hand over to another agent (chat menu) -->
+    <string name="t2_handover_menu">Hand over to another agent</string>
+    <string name="t2_handover_title">Hand over to another agent</string>
+    <string name="t2_handover_hint">A new session of the agent you pick starts in the same folder and gets this summary as its first message. This session stays as it is. Read and change the text first.</string>
+    <string name="t2_handover_agent">Hand over to</string>
+    <string name="t2_handover_last">Last %1$d messages</string>
+    <string name="t2_handover_budget">Up to %1$d characters</string>
+    <string name="t2_handover_text">Summary (you can edit it)</string>
+    <string name="t2_handover_count">%1$d characters</string>
+    <string name="t2_handover_empty">This chat has no messages yet; the summary has only the introduction.</string>
+    <string name="t2_handover_nofolder">The folder of this session is not known. Hand-over needs it.</string>
+    <string name="t2_handover_loading">Looking at the server…</string>
+    <string name="t2_handover_next">Next</string>
+    <string name="t2_handover_start_title">Start the other agent</string>
+    <string name="t2_handover_start">Start and hand over</string>
+    <string name="t2_handover_back">Back</string>
+    <string name="t2_ho_header">Hand-over: this conversation ran with %1$s in the folder %2$s. Below are the goal and the last messages. Read them, then go on where it stopped. If something is unclear, ask briefly.</string>
+    <string name="t2_ho_goal">Goal (first request):</string>
+    <string name="t2_ho_user">User:</string>
+    <string name="t2_ho_agent">%1$s:</string>
+    <string name="t2_ho_omitted">[%1$d older messages left out]</string>
+</resources>

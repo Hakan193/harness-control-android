@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a92_pic_remove">Bild entfernen</string>
+    <string name="a92_pin">Anheften</string>
+    <string name="a92_unpin">Lösen</string>
+    <string name="a92_attach_paste">Bild aus Zwischenablage einfügen</string>
+    <string name="a92_hold_hint">Nach links wischen: abbrechen, nach oben: sperren</string>
+    <string name="a92_hold_locked">Gesperrt. Zum Beenden Stopp tippen.</string>
+    <string name="a93_paste_none">Keine Bilddatei in der Zwischenablage. In der Tastatur lange auf das Bild tippen und „Einfügen“ wählen.</string>
+</resources>

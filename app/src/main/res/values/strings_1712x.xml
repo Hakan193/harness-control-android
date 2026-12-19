@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- -X -->
+    <string name="lock1712_shut">%1$d failed tries in a row: opening is shut for %2$d minutes, also if the app is closed and started again. Then you can try again. The phone\'s own screen lock counts its wrong tries separately.</string>
+    <string name="bak1712_title">Automatic backup</string>
+    <string name="bak1712_help">Once a day, when you open the app, it saves a backup (.hcbak, locked with your backup password) into a folder you choose. The seven newest files of this kind stay, older ones are removed; other files in the folder are never touched.\n\nIt holds servers, trusted server fingerprints, chat history, buttons and start choices. Imported key files are not in it: reading them needs your fingerprint, which nobody can give in the background. The manual backup above takes them.\n\nThe password is kept on this phone sealed by the Android Keystore, never as plain text. Write it down: without it nobody can open the files. It is off until you switch it on; switching it off forgets the password and the folder.</string>
+    <string name="bak1712_pick">Choose folder and switch on</string>
+    <string name="bak1712_off">Switch off</string>
+    <string name="bak1712_folder">Folder: %1$s</string>
+    <string name="bak1712_never">No backup made yet. The first one is made now.</string>
+    <string name="bak1712_last">Last backup: %1$s</string>
+    <string name="bak1712_failed">The last try failed (folder gone, no permission or no space). It is tried again within an hour when you open the app.</string>
+</resources>

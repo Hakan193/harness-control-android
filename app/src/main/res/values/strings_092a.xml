@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a92_pic_remove">Remove picture</string>
+    <string name="a92_pin">Pin</string>
+    <string name="a92_unpin">Unpin</string>
+    <string name="a92_attach_paste">Paste picture from clipboard</string>
+    <string name="a92_hold_hint">Slide left to cancel, up to lock</string>
+    <string name="a92_hold_locked">Locked. Tap Stop to end.</string>
+    <string name="a93_paste_none">No picture on the clipboard. In the keyboard, long-press the picture and choose \"Paste\".</string>
+</resources>

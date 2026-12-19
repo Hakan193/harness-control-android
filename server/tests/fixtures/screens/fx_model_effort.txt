@@ -1,0 +1,10 @@
+ Select model
+ Switch between Claude models.
+
+ ❯ 1. Default (recommended) ✔  Most capable
+   2. Sonnet                   Everyday tasks
+   3. Haiku                    Fastest
+
+ ● High effort (default) ← → to adjust
+
+ Enter to confirm · Esc to exit

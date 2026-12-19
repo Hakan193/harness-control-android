@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Feinschliff Block T: Zweispalten-Ansicht bei breitem Fenster, Schnelleinstellungs-Kachel -->
+    <string name="fs_t_pick_chat">Wähle einen Chat</string>
+    <string name="fs_t_tile_last">Letzter Chat</string>
+    <string name="fs_t_tile_list">Chats</string>
+</resources>

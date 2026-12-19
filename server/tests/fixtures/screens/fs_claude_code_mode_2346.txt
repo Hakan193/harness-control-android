@@ -1,0 +1,24 @@
+  In Code Mode, Claude works by writing and running JavaScript that calls its
+  tools, instead of calling them one at a time.
+
+  This is an early experiment. It can behave differently from normal Claude
+  Code, and it may change or be removed in any release. Claude in Chrome and
+  computer use are off in Code Mode.
+
+  A session that is resumed where Code Mode is off or unavailable moves to the
+  ordinary tools and stays on them. Older versions of Claude Code may not be
+  able to resume these sessions.
+
+  Sessions start in the same permission mode as without Code Mode, which can
+  be auto mode where it's available. In auto mode, the safety check reads each
+  piece of JavaScript once, before it runs. It doesn't check each tool call
+  that the code then makes, so it can't see values that the code works out as
+  it runs.
+
+  ❯ No, start without it
+    Yes, turn on Code Mode
+
+  Tell us how it goes with /feedback
+
+  enter to confirm · esc to start without it
+

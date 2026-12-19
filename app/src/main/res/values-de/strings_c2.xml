@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hold_text_auto">Freihändig-Modus ist an. Das Mikrofon ist nur offen, solange du diktierst oder auf das Weckwort wartest.</string>
+    <string name="hold_auto_off">Auto aus</string>
+    <string name="auto_big_start">Auto</string>
+    <string name="auto_big_listen">Nimmt auf. Tippen zum Anhalten.</string>
+    <string name="auto_big_read">Liest vor. Tippen zum Anhalten.</string>
+    <string name="auto_big_wake">Tippen oder \"%1$s\" sagen, um weiterzumachen.</string>
+    <string name="auto_big_wait">Wartet auf die Antwort.</string>
+    <string name="wake_title">Weckwort offline</string>
+    <string name="wake_note">Das Weckwort wird auf dem Handy mit Vosk (Apache-2.0) erkannt. Beim Warten verlässt kein Ton das Handy. Das Sprachmodell (%1$d MB) wird einmal von alphacephei.com über HTTPS geladen und gegen eine feste Prüfsumme geprüft. Das ist die einzige Netzverbindung dieser Funktion.</string>
+    <string name="wake_status_ready">Modell ist auf dem Handy. Das Weckwort funktioniert offline.</string>
+    <string name="wake_status_missing">Noch kein Modell. Bis dahin hört die Spracherkennung des Handys auf das Weckwort.</string>
+    <string name="wake_load">Modell laden (%1$d MB)</string>
+    <string name="wake_loading">Lädt: %1$d MB</string>
+    <string name="wake_err_network">Das Modell ließ sich nicht laden. Prüfe die Verbindung und versuche es noch einmal.</string>
+    <string name="wake_err_checksum">Die geladene Datei ist nicht die erwartete und wurde verworfen.</string>
+    <string name="wake_err_broken">Das Modell ließ sich nicht entpacken.</string>
+    <string name="wake_aec">Echounterdrückung beim Lauschen (je nach Auto unterschiedlich zuverlässig)</string>
+    <string name="wake_keys_note">Medientasten: Play/Pause ist der große Knopf, Weiter sendet, Zurück löscht den letzten Satz, Stopp hält an.</string>
+</resources>

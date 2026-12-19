@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chat-Bedienung, Teilen, Push (Paket E) -->
+    <string name="chat_notice_done">Fertig</string>
+    <string name="notice_allow">Erlauben</string>
+    <string name="notice_deny">Ablehnen</string>
+
+    <string name="e_slash_open">Befehle</string>
+    <string name="e_slash_title">Befehle</string>
+    <string name="e_slash_own">eigener</string>
+    <string name="e_slash_arg">Wort hinter dem Befehl</string>
+    <string name="e_slash_run">Ausführen</string>
+    <string name="e_slash_model">Modell wählen:</string>
+    <string name="e_slash_model_menu">Modellmenü anzeigen</string>
+    <string name="e_slash_nothing">Die Sitzung zeigt dazu nichts an.</string>
+
+    <string name="e_wait_offline">Wartet auf die Verbindung</string>
+    <string name="e_wait_sending">Wird gesendet</string>
+    <string name="e_wait_busy">Wird gesendet, sobald der Assistent frei ist</string>
+    <string name="e_wait_refused">%1$s</string>
+    <string name="e_wait_edit">Bearbeiten</string>
+    <string name="e_wait_delete">Wartende Nachricht löschen</string>
+    <string name="e_stop_and_send">Stoppen und stattdessen senden</string>
+
+    <string name="e_swipe_allow">Erlaubt in 3 Sekunden</string>
+    <string name="e_swipe_deny">Abgelehnt in 3 Sekunden</string>
+    <string name="e_swipe_undo">Rückgängig</string>
+
+    <string name="e_term_view">Terminal im Chat</string>
+    <string name="e_term_open">Terminal öffnen</string>
+
+    <string name="e_select">Nachrichten auswählen</string>
+    <string name="e_selected">%1$d ausgewählt</string>
+    <string name="e_select_message">Diese Nachricht auswählen</string>
+    <string name="e_select_copy">Ausgewählte Nachrichten kopieren</string>
+    <string name="e_select_share">Ausgewählte Nachrichten teilen</string>
+
+    <string name="e_share_title">In einen Chat teilen</string>
+    <string name="e_share_text">Text: %1$s</string>
+    <string name="e_share_pick">Welcher Chat bekommt es?</string>
+    <string name="e_share_none">Kein Chat ist verbunden. Erst einen Server verbinden, dann noch einmal teilen.</string>
+    <string name="e_share_send">Senden</string>
+    <plurals name="e_share_files">
+        <item quantity="one">%1$d Datei</item>
+        <item quantity="other">%1$d Dateien</item>
+    </plurals>
+
+    <string name="e_push_title">Push ohne Google</string>
+    <string name="e_push_intro">Mit einer UnifiedPush-App auf diesem Handy (zum Beispiel ntfy) kann der Server dich benachrichtigen, auch wenn diese App geschlossen ist. Nichts läuft über Google. Ein Push sagt nur, dass eine Antwort oder eine Frage da ist und in welchem Chat, nie was darin steht.</string>
+    <string name="e_push_no_distributor">Keine UnifiedPush-App gefunden. Installiere eine, zum Beispiel ntfy, und komm dann zurück.</string>
+    <string name="e_push_enable">Einschalten</string>
+    <string name="e_push_on">Eingeschaltet. Trage das auf dem Server in channel.json ein:</string>
+    <string name="e_push_copy">Kopieren</string>
+    <string name="e_push_off">Ausschalten</string>
+    <string name="e_push_failed">Hat nicht geklappt (%1$s)</string>
+    <string name="e_help_title">Chat bedienen</string>
+    <string name="e_help_text">Befehle: Der Knopf mit den spitzen Klammern neben dem Feld zeigt alle Slash-Befehle des Werkzeugs; wer „/“ ins Feld tippt, bekommt Vorschläge. /model fragt nach dem Modell.\nWarten: Eine Nachricht ohne Verbindung oder bei beschäftigtem Werkzeug wartet über dem Feld und geht von selbst raus. Dort kannst du sie ändern oder löschen.\nLange auf Senden drücken, während der Assistent arbeitet: stoppt ihn und sendet stattdessen deinen Text.\nFragen mit Ja und Nein: nach rechts wischen heißt Ja, nach links Nein; 3 Sekunden Zeit zum Zurücknehmen. Bei harmlosen Lese-Fragen kann die Benachrichtigung die beiden Knöpfe tragen.\nMenü, Terminal im Chat: zeigt die letzten Zeilen des Sitzungsbildschirms (aus, bis du es einschaltest).\nMenü, Nachrichten auswählen: Nachrichten ankreuzen, dann kopieren oder teilen; Bilder und Dateien gehen mit.\nAus anderen Apps: im Teilen-Menü des Systems Harness Control wählen, dann den Chat.\nPush ohne Google: im Seitenmenü.</string>
+    <string name="e_tour_step">Schritt %1$d von %2$d</string>
+    <string name="e_tour_skip">Überspringen</string>
+    <string name="e_tour_next">Weiter</string>
+    <string name="e_tour_done">Fertig</string>
+    <string name="e_tour1_title">Server hinzufügen</string>
+    <string name="e_tour1_text">Deine Assistenten laufen auf deinem eigenen Server. Öffne das Seitenmenü, wähle Server und dann Server hinzufügen: den QR-Code scannen, den der Server zeigt, oder Adresse und Benutzernamen eintippen. Die App fragt nach, bevor sie dem Fingerabdruck des Servers traut.</string>
+    <string name="e_tour2_title">Mit dem Assistenten chatten</string>
+    <string name="e_tour2_text">Öffne einen Chat aus der Liste und schreibe wie in einem Messenger. Fragen des Assistenten kommen als Knöpfe. Der Knopf mit den spitzen Klammern zeigt seine Befehle, die Büroklammer sendet ein Bild oder eine Datei, und eine Nachricht ohne Verbindung wartet und geht von selbst raus.</string>
+    <string name="e_tour3_title">Freihändig</string>
+    <string name="e_tour3_text">Im Menü eines Chats hört der Auto-Modus zu und liest die Antworten vor, damit du beim Gehen oder Fahren arbeiten kannst. Jede Seite hat ein Fragezeichen mit einer kurzen Erklärung und einem Beispiel.</string>
+</resources>

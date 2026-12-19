@@ -1,0 +1,2 @@
+# ~/.codex/config.toml  (the OLD way: Codex passes one JSON argument, only "agent-turn-complete" exists. Better: `hc-hook install codex` writes ~/.codex/hooks.json with all lifecycle hooks; both together are fine, a second "done" within 5 s is dropped)
+notify = ["hc-hook", "codex"]

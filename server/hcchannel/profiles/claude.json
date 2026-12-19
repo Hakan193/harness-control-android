@@ -1,0 +1,28 @@
+{
+  "name": "claude",
+  "first_start": ["(?i)loading development channels", "(?i)autocompact now defaults",
+                  ["(?i)^in code mode, claude works by", "Turn on Code Mode?"], "(?i)turn on code mode", "(?i)do you trust the (files|contents)",
+                  ["(?i)quick safety check", "Quick safety check: Is this a project you created or one you trust?"],
+                  "(?i)new mcp server found in this project", "(?i)warning: claude code running in bypass permissions mode",
+                  ["(?i)yes, switch to ", "Switch model?"]],
+  "_comment": "Claude Code (TUI). Screens in tests/fixtures/screens are re-created from memory/docs, not recorded: re-record against a throw-away session before relying on it.",
+  "pointer": "❯›>",
+  "abort_keys": ["Escape"],
+  "submit_key": "Enter",
+  "max_trailing_lines": 6,
+  "max_gap": 2,
+  "volatile": "(?i)esc to interrupt|\\(\\d+s\\b|tokens",
+  "kinds": [
+    {"kind": "limit", "match": ["(?i)hit your (usage )?limit", "(?i)wait for (the )?limit", "(?i)limit to reset", "(?i)usage limit"]},
+    {"kind": "model", "match": ["(?i)select model", "(?i)switch between claude models"]},
+    {"kind": "plan", "match": ["(?i)ready to code", "(?i)would you like to proceed", "(?i)keep planning"]},
+    {"kind": "login", "match": ["(?i)select login method", "(?i)choose the text style"]},
+    {"kind": "permission", "match": ["(?i)do you want to", "(?i)don't ask again", "(?i)allow all edits"]}
+  ],
+  "roles": {"allow": "^(Yes|Ja)\\b", "deny": "^(No|Nein)\\b"},
+  "custom_option": "(?i)tell claude what to do differently|type something|^other\\b",
+  "cards": true,
+  "sent_timeout": 20,
+  "idle": ["(?i)^\\? for shortcuts", "(?i)^[⏸⏵]+\\s*(manual|auto|plan|accept edits|bypass permissions)\\b.*\\bon\\b(?!.*esc to interrupt)", "(?i)^(manual|auto|plan) mode on\\b(?!.*esc to interrupt)"],
+  "yesno": null
+}

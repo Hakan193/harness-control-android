@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paket B: Codex-Einrichtung, Erststart-Dialoge, Zugangsdaten-Anfragen -->
+    <string name="codex_hooks_installed">Die Codex-Hooks sind eingerichtet. Codex fragt einmal nach der Prüfung: im Terminal /hooks eingeben und ihnen vertrauen.</string>
+    <string name="codex_hooks_failed">Die Codex-Hooks konnten nicht eingerichtet werden (die Einstellungsdatei hat eine unerwartete Form). Nichts wurde geändert.</string>
+    <string name="first_start_note">Diese Frage gehört zum ersten Start des Werkzeugs. Sie wird hier nur angezeigt; beantworte sie im Terminal.</string>
+    <string name="secret_ask_note">Der Wert geht nie durch den Chat oder den Dienst: die App schreibt ihn selbst in die Datei.</string>
+    <string name="secret_result_ok">Geschrieben. Die KI erfährt nur, dass es geklappt hat.</string>
+    <string name="secret_result_failed">Der Wert konnte nicht auf den Server geschrieben werden.</string>
+    <string name="secret_result_missing">Diesen Wert gibt es im Tresor nicht.</string>
+    <string name="secret_result_cancelled">Die Fingerabdruck-Abfrage wurde abgebrochen, es wurde nichts geschrieben.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_stop_send_hint">Press and hold the arrow: stop the assistant and send this instead</string>
+    <string name="f_sessions_cut">The list of running programs on this server was too long and was cut off. Some sessions may be missing.</string>
+    <string name="f_vault_file_hint">for example /home/me/project/.env</string>
+</resources>

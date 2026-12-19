@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.9.5: only the "benchmark" variant (release code, debug signature) may be profiled from the shell by the macrobenchmark module; the release manifest has no such entry. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <profileable android:shell="true" tools:targetApi="q" />
+    </application>
+</manifest>

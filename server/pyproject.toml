@@ -1,0 +1,25 @@
+[project]
+name = "harness-control-channel"
+version = "0.1.0"
+description = "Channel service for the Harness Control app: MCP channel for Claude Code, tmux menu cards, ntfy/UnifiedPush push, hooks for other agents"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = []   # standard library only
+
+[project.scripts]
+hc-channeld = "hcchannel.daemon:main"
+hc-mcp = "hcchannel.mcp_shim:main"
+hc-hook = "hcchannel.hook:main"
+hc-menu = "hcchannel.menus:main"
+hc-run = "hcchannel.run:main"
+hc-statusline = "hcchannel.statusline:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hcchannel"]
+[tool.setuptools.package-data]
+hcchannel = ["profiles/*.json"]

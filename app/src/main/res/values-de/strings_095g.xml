@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.9.5 Aussehen: Block "Getrennt" und "Sitzung beendet" (Entwurf getrennt/beendet) -->
+    <string name="link_lost_title">Getrennt</string>
+    <string name="link_lost_sub">%1$s antwortet nicht. Letzter Stand %2$s.</string>
+    <string name="link_lost_sub_nolast">%1$s antwortet nicht.</string>
+    <string name="link_retry">Erneut verbinden</string>
+    <string name="link_retrying">Verbinde …</string>
+    <string name="link_retry_failed">Das hat nicht geklappt.</string>
+    <string name="clock_strength_title">Uhr hinter Nachrichten</string>
+    <string name="clock_strength_quiet">Leise</string>
+    <string name="clock_strength_medium">Mittel</string>
+    <string name="clock_strength_strong">Kräftig</string>
+    <string name="clock_strength_hint">Wie stark die Uhr hinter den Nachrichten zu sehen ist. Der Text bleibt in jeder Stufe gut lesbar.</string>
+</resources>
