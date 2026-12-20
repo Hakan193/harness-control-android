@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.5, repository update
+
+Repository only, APK unchanged (the release APK of 0.9.5 stays as published).
+
+- Added `THIRD_PARTY_LICENSES.md`: licence texts and copyright lines of the bundled third-party parts, including the native libraries (Vosk with Kaldi, OpenFst, OpenBLAS and CLAPACK; Conscrypt with BoringSSL; libvterm; libffi; libyuv), and `NOTICE` completed.
+- README and CONTRIBUTING corrected: app test result (2026 tests, 1946 pass, 1 fails, 79 skipped), name of the unsigned release file, SDK platform 37.1, SDK licences and memory, debug key.
+- A comment in one test file no longer names a device model.
+
 ## 0.9.5
 
 First public source release (Apache-2.0).

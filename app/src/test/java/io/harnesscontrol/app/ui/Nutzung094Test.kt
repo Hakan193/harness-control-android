@@ -34,7 +34,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.annotation.ConscryptMode
 
 /**
- * 0.9.4: the usage at the top of the chat in own FULL lines, as wide as the S24 Ultra really is
+ * 0.9.4: the usage at the top of the chat in own FULL lines, as wide as a tall phone really is
  * (1080 px at 450 dpi = 384 dp) and with the letters of the larger setting (1.3). The line 1 is the cost, line 2 "5 h: X % verbraucht · neu HH:MM", line 3 "Woche: Y % verbraucht · neu <Tag>";
  * the thin bar sits UNDER its text, so that it never takes room from the words.
  */

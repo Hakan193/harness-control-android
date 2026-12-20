@@ -139,8 +139,9 @@ The terminal needs only an SSH server. For the chat, the server runs the channel
 This is a 0.9 release; the list is what we know, not a promise that nothing else is missing.
 
 - **Inviting a second phone has no counterpart in the service yet.** The app has the screens for sharing a chat with another phone by one-time code, but the channel service in `server/` does not provide the other end. Do not rely on it.
-- **Test coverage of this snapshot is partial.** The 731 tests of the service pass (`Ran 731 tests ... OK`). The app's tests were not built or run on this exact snapshot. An earlier build of the cleaned source compiled all test sources and ran 108 tests in 9 classes, all green;
-  after that, only comments, texts and test data were changed. The release APK was built before comments and texts of the source were cleaned up for publication; the program code in `app/src/main` is the same outside comments (see the release notes).
+- **One app test fails on this snapshot.** `./gradlew testDebugUnitTest` ends with `2026 tests completed, 1 failed, 79 skipped` and `BUILD FAILED` (about two minutes with a warm cache): 1946 tests pass, 79 integration tests are skipped without `HC_TEST_*`, and `FsStringsTest.everySwitchOfThePageHasAnEnglishAndAGermanLabel` fails.
+  The reason is a real fault: the switch "Reduce effects" (`b_effekte_reduzieren`) has no label in `strings_fn.xml`, neither English nor German, so the English interface shows the German title for that one switch. The 0.9.5 APK has the same fault.
+  The 731 tests of the service pass (`Ran 731 tests ... OK`). The release APK was built before comments and texts of the source were cleaned up for publication; the program code in `app/src/main` is the same outside comments (see the release notes).
 - **The service tests are not hermetic** when a real tmux server named `hc` runs on the same machine: some tests then find its sessions and stop at their own safety check.
   Run them with their own `HOME`, `XDG_CONFIG_HOME` and `TMUX_TMPDIR` and with `TMUX`, `TMUX_PANE`, `HC_SESSION` and `HC_SECRET` unset (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 - **The quick start was only partly played through for this release.** `./install.sh --no-service` and `hc-channeld token` ran in an empty home directory (exit 0); the systemd path, the phone steps and a first chat on a fresh machine were not. The service was run on Python 3.12 only; its source is syntax-checked for 3.9 but was not run there.
@@ -168,32 +169,33 @@ This is a 0.9 release; the list is what we know, not a promise that nothing else
 
 ## Build
 
-Needs JDK 17 and the Android SDK (platform 37, build-tools 36.1.0).
+Needs JDK 17 (the build was run with JDK 17; newer JDKs were not tried) and the Android SDK: platform 37.1 (`platforms;android-37.1`, from `compileSdk = 37` with `compileSdkMinor = 1`), build-tools 36.1.0 and accepted SDK licences (`sdkmanager --licenses`). Gradle and the Kotlin daemon need about 8 GB of free memory.
 
 ```sh
 echo "sdk.dir=/path/to/android-sdk" > local.properties
-./gradlew assembleDebug          # app/build/outputs/apk/debug/, signed with the public debug key: do not distribute
-./gradlew testDebugUnitTest
+./gradlew assembleDebug          # app/build/outputs/apk/debug/, signed with the debug key the Android Gradle Plugin creates on your machine (~/.android/debug.keystore): do not distribute
+./gradlew testDebugUnitTest      # ends with BUILD FAILED on this snapshot, see "Known limitations"
 ```
 
 Release APK:
 
 ```sh
-./gradlew assembleRelease        # app/build/outputs/apk/release/app-release.apk
+./gradlew assembleRelease        # with a key: app/build/outputs/apk/release/app-release.apk; without: app-release-unsigned.apk
 ```
 
 The signing key is read from the environment (`HC_KEYSTORE`, `HC_KEYSTORE_PASSWORD`, `HC_KEY_ALIAS`, `HC_KEY_PASSWORD`) or from a `keystore.properties` in the project root
 (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`). That file and the usual key file types (`*.jks`, `*.keystore`, `*.p12`, `*.pfx`, `*.pem`, `*.key`, `id_*`) are in `.gitignore`.
 Create a key once with `keytool -genkeypair -keystore release.jks -alias hc-release -keyalg RSA -keysize 4096 -validity 9125`
 and keep it and its password outside the repository and backed up: without it no update can be published.
-Without key data `assembleRelease` makes an unsigned APK. Check with `apksigner verify --print-certs app-release.apk`.
+Without key data `assembleRelease` makes an unsigned APK, `app-release-unsigned.apk`, and Gradle prints no hint. With only some of the four values set it does the same (read from `app/build.gradle.kts`, not tried).
+Check a signed APK with `apksigner verify --print-certs app-release.apk` (needs `JAVA_HOME`); on `app-release-unsigned.apk` it reports `DOES NOT VERIFY`, as expected.
 
 `SshLinkIntegrationTest` and the other integration tests need a throwaway SSH server and are skipped unless `HC_TEST_HOST`, `HC_TEST_PORT`, `HC_TEST_USER`, `HC_TEST_PW` and `HC_TEST_KEYDIR` are set.
 Never point them at a real server. The service tests are in `server/tests/` (Python, `unittest`, they start their own throwaway tmux server).
 
 ## Contributing and licence
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Apache License 2.0, see [LICENSE](LICENSE). Third-party components and their licences: [NOTICE](NOTICE) and the About screen in the app.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Apache License 2.0, see [LICENSE](LICENSE). Third-party components and their licences: [NOTICE](NOTICE), [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) (licence texts and copyright lines) and the About screen in the app.
 
 ## Trademarks
 
@@ -225,6 +227,6 @@ Claude Code, Codex, OpenCode, Gemini CLI, Qwen Code, Aider, Goose, Amp, Crush, A
 - **Sicherheit:** keine Analyse-Bibliothek, kein Android-Backup, SSH-Passwörter werden nicht gespeichert, Host-Schlüssel geprüft, Kanal nur auf Loopback hinter dem SSH-Tunnel,
   Bilder ohne Metadaten, Release mit R8 verkleinert, SHA-256 zum Prüfen. Der Signaturschlüssel gehört nie ins Repository. Sicherheitslücken bitte über GitHub „Report a vulnerability“ melden, siehe [SECURITY.md](SECURITY.md).
 - **Grenzen, ehrlich:** Kanäle von Claude Code sind eine Forschungsvorschau von Anthropic. Die Einladung eines zweiten Handys per Einmalcode hat in der App Bildschirme,
-  aber der Dienst in `server/` liefert die Gegenseite noch nicht. Der Dienst ist für eine Person je Server gedacht. Einige Hilfetexte in der App (Änderungen: „es wird nie etwas hochgeladen“; Tresor: nicht in der Sicherung; Anbieter-Schlüssel: „nie in einer Sicherung“) sind älter als der Code und stimmen in diesen Einzelheiten nicht mehr; maßgeblich ist dieser Text. Die volle Testreihe der App wurde für diesen Stand nicht gefahren (die 731 Tests des Dienstes laufen grün), der Schnellstart wurde nicht auf einem frischen Rechner durchgespielt. Keine iOS-Version, nicht bei Google Play.
+  aber der Dienst in `server/` liefert die Gegenseite noch nicht. Der Dienst ist für eine Person je Server gedacht. Einige Hilfetexte in der App (Änderungen: „es wird nie etwas hochgeladen“; Tresor: nicht in der Sicherung; Anbieter-Schlüssel: „nie in einer Sicherung“) sind älter als der Code und stimmen in diesen Einzelheiten nicht mehr; maßgeblich ist dieser Text. Die Testreihe der App (`./gradlew testDebugUnitTest`) endet für diesen Stand mit `BUILD FAILED`: 2026 Tests, 1946 grün, 79 übersprungen (Integrationstests ohne `HC_TEST_*`), 1 rot: `FsStringsTest.everySwitchOfThePageHasAnEnglishAndAGermanLabel`, weil für den Schalter „Effekte reduzieren“ in `strings_fn.xml` kein Bezeichnungstext steht (die englische Oberfläche zeigt dafür den deutschen Titel; dasselbe gilt für die APK 0.9.5); die 731 Tests des Dienstes laufen grün, der Schnellstart wurde nicht auf einem frischen Rechner durchgespielt. Keine iOS-Version, nicht bei Google Play.
 - **Bauen:** `./gradlew assembleRelease`; Schlüssel aus `HC_KEYSTORE`, `HC_KEYSTORE_PASSWORD`, `HC_KEY_ALIAS`, `HC_KEY_PASSWORD` oder aus `keystore.properties` (nicht in git).
-- **Lizenz und Unabhängigkeit:** Apache-2.0, siehe `LICENSE` und `NOTICE`. Das Projekt ist ein unabhängiges Gemeinschaftsprojekt und gehört nicht zu Harness Inc., Anthropic, OpenAI, Google oder anderen genannten Anbietern, wird von ihnen weder unterstützt noch gefördert; die genannten Namen gehören ihren Inhabern und dienen nur der Beschreibung.
+- **Lizenz und Unabhängigkeit:** Apache-2.0, siehe `LICENSE`, `NOTICE` und `THIRD_PARTY_LICENSES.md`. Das Projekt ist ein unabhängiges Gemeinschaftsprojekt und gehört nicht zu Harness Inc., Anthropic, OpenAI, Google oder anderen genannten Anbietern, wird von ihnen weder unterstützt noch gefördert; die genannten Namen gehören ihren Inhabern und dienen nur der Beschreibung.
